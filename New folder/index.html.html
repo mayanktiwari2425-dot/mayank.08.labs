@@ -1,0 +1,2930 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mayank — Developer &amp; Founder | .08 Labs</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #09090b;
+      color: #fafafa;
+    }
+    .grid-bg {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-indigo-500/30 selection:text-indigo-200">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-50 border-b border-zinc-800/80 bg-zinc-950/80 backdrop-blur-md">
+    <div class="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+      <a href="#" class="font-mono text-sm font-semibold tracking-tight text-white">
+        Mayank<span class="text-indigo-400">.08lab.in</span>
+      </a>
+      <nav class="flex items-center gap-6 text-sm text-zinc-400">
+        <a href="#projects" class="transition hover:text-white">Projects</a>
+        <a href="#achievements" class="transition hover:text-white">Credentials</a>
+        <a href="#contact" class="rounded-full bg-zinc-900 px-3.5 py-1.5 text-xs font-medium text-zinc-200 ring-1 ring-zinc-800 transition hover:bg-zinc-800">
+          Get in Touch
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="grid-bg relative border-b border-zinc-800/80">
+    <div class="mx-auto max-w-5xl px-6 py-20 md:py-28">
+      <div class="inline-flex items-center gap-2 rounded-full border border-indigo-500/30 bg-indigo-500/10 px-3 py-1 font-mono text-xs text-indigo-300">
+        <span class="h-2 w-2 rounded-full bg-indigo-400 animate-pulse"></span>
+        Building at .08 Labs
+      </div>
+
+      <h1 class="mt-6 text-4xl font-bold tracking-tight text-white sm:text-6xl">
+        Hi, I’m <span class="bg-gradient-to-r from-indigo-400 via-sky-400 to-emerald-400 bg-clip-text text-transparent">Mayank</span>.
+      </h1>
+
+      <p class="mt-5 max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
+        An 11th Standard Student and founder of <strong class="font-medium text-zinc-200">.08 Labs</strong>. I build browser games, AI engines, and interactive student simulations.
+      </p>
+
+      <!-- Social & Quick Links -->
+      <div class="mt-8 flex flex-wrap items-center gap-3">
+        <a href="#projects" class="rounded-lg bg-white px-5 py-2.5 text-sm font-semibold text-zinc-950 transition hover:bg-zinc-200">
+          Explore Games
+        </a>
+        <a href="https://youtube.com/@the_mayank_mode?si=Ks1ubdEnQEqVexwn" target="_blank" rel="noopener noreferrer" class="rounded-lg border border-zinc-800 bg-zinc-900/70 px-4 py-2.5 text-sm font-medium text-zinc-300 transition hover:border-zinc-700 hover:text-white">
+          YouTube
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Grid (4 Interactive Games) -->
+  <section id="projects" class="mx-auto max-w-5xl px-6 py-20">
+    <div class="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
+      <div>
+        <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Featured Projects</h2>
+        <p class="mt-1 text-sm text-zinc-400">Playable browser games, AI engines, and interactive simulations under .08 Labs.</p>
+      </div>
+      <span class="font-mono text-xs text-zinc-500">04 PLAYABLE GAMES</span>
+    </div>
+
+    <div class="mt-10 grid gap-6 sm:grid-cols-2">
+
+    <!-- Game Card 1: IIT Aspirant 7-Day Routine -->
+      <article class="group flex flex-col justify-between rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6 transition hover:-translate-y-1 hover:border-sky-500/50 hover:bg-zinc-900/80">
+        <div>
+          <div class="flex items-center justify-between">
+            <span class="rounded-md bg-sky-500/10 px-2.5 py-1 font-mono text-xs text-sky-300">Life Simulation</span>
+            <span class="font-mono text-xs text-zinc-500">Game 01</span>
+          </div>
+          <h3 class="mt-4 text-xl font-semibold text-white group-hover:text-sky-300 transition">IIT Aspirant: 7-Day Routine</h3>
+          <p class="mt-2 text-sm leading-relaxed text-zinc-400">
+          </p>
+        </div>
+        <div class="mt-6">
+          <div class="flex flex-wrap gap-2">
+            <span class="rounded bg-zinc-800 px-2 py-0.5 font-mono text-xs text-zinc-300">.html</span>
+            <span class="rounded bg-zinc-800 px-2 py-0.5 font-mono text-xs text-zinc-300">lifestyle</span>
+            <span class="rounded bg-zinc-800 px-2 py-0.5 font-mono text-xs text-zinc-300">.08  labs</span>
+          </div>
+          <div class="mt-5 flex items-center gap-4 border-t border-zinc-800/80 pt-4 text-xs font-medium">
+            <a href="#iit-routine-playground" class="text-sky-400 hover:text-sky-300">Play Now ↓</a>
+          </div>
+        </div>
+      </article>
+ <!-- Game Card 2: Mayank: Miles From Home -->
+      <article class="group flex flex-col justify-between rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6 transition hover:-translate-y-1 hover:border-amber-500/50 hover:bg-zinc-900/80">
+        <div>
+          <div class="flex items-center justify-between">
+            <span class="rounded-md bg-amber-500/10 px-2.5 py-1 font-mono text-xs text-amber-300">Story Sim</span>
+            <span class="font-mono text-xs text-zinc-500">Game 02</span>
+          </div>
+          <h3 class="mt-4 text-xl font-semibold text-white group-hover:text-amber-300 transition">Mayank: Miles From Home</h3>
+          <p class="mt-2 text-sm leading-relaxed text-zinc-400">
+          </p>
+        </div>
+        <div class="mt-6">
+          <div class="flex flex-wrap gap-2">
+            <span class="rounded bg-zinc-800 px-2 py-0.5 font-mono text-xs text-zinc-300">.html</span>
+            <span class="rounded bg-zinc-800 px-2 py-0.5 font-mono text-xs text-zinc-300">Mayank</span>
+            <span class="rounded bg-zinc-800 px-2 py-0.5 font-mono text-xs text-zinc-300">.08 labs</span>
+          </div>
+          <div class="mt-5 flex items-center gap-4 border-t border-zinc-800/80 pt-4 text-xs font-medium">
+            <a href="#mayank-story-playground" class="text-amber-400 hover:text-amber-300">Play Now ↓</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Game Card 3: Minimax Tic-Tac-Toe -->
+      <article class="group flex flex-col justify-between rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6 transition hover:-translate-y-1 hover:border-indigo-500/50 hover:bg-zinc-900/80">
+        <div>
+          <div class="flex items-center justify-between">
+            <span class="rounded-md bg-indigo-500/10 px-2.5 py-1 font-mono text-xs text-indigo-300">Strategy AI</span>
+            <span class="font-mono text-xs text-zinc-500">Game 03</span>
+          </div>
+          <h3 class="mt-4 text-xl font-semibold text-white group-hover:text-indigo-300 transition">Minimax Tic-Tac-Toe</h3>
+          <p class="mt-2 text-sm leading-relaxed text-zinc-400">
+          </p>
+        </div>
+        <div class="mt-6">
+          <div class="flex flex-wrap gap-2">
+            <span class="rounded bg-zinc-800 px-2 py-0.5 font-mono text-xs text-zinc-300">.html</span>
+            <span class="rounded bg-zinc-800 px-2 py-0.5 font-mono text-xs text-zinc-300">Tic-Tac-Toe</span>
+            <span class="rounded bg-zinc-800 px-2 py-0.5 font-mono text-xs text-zinc-300">.08  labs</span>
+          </div>
+          <div class="mt-5 flex items-center gap-4 border-t border-zinc-800/80 pt-4 text-xs font-medium">
+            <a href="#playground" class="text-indigo-400 hover:text-indigo-300">Play Now ↓</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Game Card 4: Minimax Chess Engine -->
+      <article class="group flex flex-col justify-between rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6 transition hover:-translate-y-1 hover:border-emerald-500/50 hover:bg-zinc-900/80">
+        <div>
+          <div class="flex items-center justify-between">
+            <span class="rounded-md bg-emerald-500/10 px-2.5 py-1 font-mono text-xs text-emerald-300">Board Engine</span>
+            <span class="font-mono text-xs text-zinc-500">Game 04</span>
+          </div>
+          <h3 class="mt-4 text-xl font-semibold text-white group-hover:text-emerald-300 transition">Minimax Chess Engine</h3>
+          <p class="mt-2 text-sm leading-relaxed text-zinc-400">
+          </p>
+        </div>
+        <div class="mt-6">
+          <div class="flex flex-wrap gap-2">
+            <span class="rounded bg-zinc-800 px-2 py-0.5 font-mono text-xs text-zinc-300">.html</span>
+            <span class="rounded bg-zinc-800 px-2 py-0.5 font-mono text-xs text-zinc-300">Game Logic</span>
+            <span class="rounded bg-zinc-800 px-2 py-0.5 font-mono text-xs text-zinc-300">.08  labs</span>
+          </div>
+          <div class="mt-5 flex items-center gap-4 border-t border-zinc-800/80 pt-4 text-xs font-medium">
+            <a href="#chess-playground" class="text-emerald-400 hover:text-emerald-300">Play Now ↓</a>
+          </div>
+        </div>
+      </article>
+
+       </div>
+  </section>
+
+  <!-- Credentials & Milestones -->
+  <section id="achievements" class="border-t border-zinc-800/80 bg-zinc-900/20">
+    <div class="mx-auto max-w-5xl px-6 py-20">
+      <h2 class="text-2xl font-bold tracking-tight text-white">Works</h2>
+     
+        <div class="rounded-xl border border-zinc-800 bg-zinc-950 p-5">
+          <p class="font-mono text-xs text-indigo-400">Ongoing</p>
+          <h3 class="mt-1 font-semibold text-white">Open Web Utilities</h3>
+          <p class="mt-1 text-sm text-zinc-400">Building free educational tools for students across India.</p>
+      
+    </div>
+  </section>
+ <!-- Game 03: IIT Aspirant Daily Routine Game (Energy-Proportional Pushups + Market) -->
+  <section id="iit-routine-playground" class="border-t border-zinc-800/80">
+    <div class="mx-auto max-w-5xl px-6 py-20">
+      <div class="text-center">
+        <span class="rounded-full border border-sky-500/30 bg-sky-500/10 px-3 py-1 font-mono text-xs text-sky-300">
+          Game 01· Life Simulation
+        </span>
+        <h2 class="mt-3 text-2xl font-bold tracking-tight text-white">IIT Aspirant: 7-Day Routine</h2>
+      </div>
+
+      <div id="iit-routine-wrapper">
+        <style>
+          #iit-routine-wrapper {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            color: #fafafa;
+            max-width: 680px;
+            margin: 28px auto 0;
+            background-color: #18181b;
+            border: 1px solid #27272a;
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+          }
+
+          #iit-routine-wrapper .ir-top-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid #27272a;
+            margin-bottom: 16px;
+          }
+
+          #iit-routine-wrapper .ir-time-badge {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #818cf8;
+            background: rgba(99, 102, 241, 0.12);
+            border: 1px solid rgba(99, 102, 241, 0.3);
+            padding: 6px 12px;
+            border-radius: 8px;
+          }
+
+          #iit-routine-wrapper .ir-badge-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+          }
+
+          #iit-routine-wrapper .ir-pantry-badge {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: #fbbf24;
+            background: rgba(245, 158, 11, 0.12);
+            border: 1px solid rgba(245, 158, 11, 0.3);
+            padding: 6px 10px;
+            border-radius: 8px;
+          }
+
+          #iit-routine-wrapper .ir-score-badge {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #34d399;
+            background: rgba(16, 185, 129, 0.12);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            padding: 6px 12px;
+            border-radius: 8px;
+          }
+
+          #iit-routine-wrapper .ir-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-bottom: 16px;
+          }
+
+          #iit-routine-wrapper .ir-stat-card {
+            background: #09090b;
+            border: 1px solid #27272a;
+            border-radius: 10px;
+            padding: 10px 12px;
+          }
+
+          #iit-routine-wrapper .ir-stat-header {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: #a1a1aa;
+            margin-bottom: 6px;
+          }
+
+          #iit-routine-wrapper .ir-bar-bg {
+            width: 100%;
+            height: 7px;
+            background: #27272a;
+            border-radius: 999px;
+            overflow: hidden;
+          }
+
+          #iit-routine-wrapper .ir-bar-fill {
+            height: 100%;
+            border-radius: 999px;
+            transition: width 0.3s ease;
+          }
+
+          #iit-routine-wrapper .ir-canvas-wrap {
+            position: relative;
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #27272a;
+            background: #09090b;
+            margin-bottom: 14px;
+          }
+
+          #iit-routine-wrapper canvas {
+            display: block;
+            width: 100%;
+            height: 220px;
+          }
+
+          #iit-routine-wrapper .ir-activity-label {
+            position: absolute;
+            top: 10px;
+            left: 12px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.75rem;
+            color: #e4e4e7;
+            background: rgba(9, 9, 11, 0.78);
+            border: 1px solid #27272a;
+            padding: 4px 10px;
+            border-radius: 6px;
+          }
+
+          #iit-routine-wrapper .ir-synergy-tag {
+            position: absolute;
+            top: 10px;
+            right: 12px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.72rem;
+            padding: 4px 10px;
+            border-radius: 6px;
+            background: rgba(16, 185, 129, 0.16);
+            border: 1px solid rgba(16, 185, 129, 0.35);
+            color: #6ee7b7;
+          }
+
+          #iit-routine-wrapper .ir-log {
+            font-size: 0.85rem;
+            color: #d4d4d8;
+            background: #09090b;
+            border: 1px solid #27272a;
+            border-radius: 8px;
+            padding: 10px 14px;
+            margin-bottom: 16px;
+            min-height: 42px;
+            display: flex;
+            align-items: center;
+          }
+
+          #iit-routine-wrapper .ir-actions {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+            gap: 10px;
+          }
+
+          #iit-routine-wrapper .ir-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            text-align: left;
+            padding: 10px 12px;
+            background: #09090b;
+            border: 1px solid #27272a;
+            border-radius: 10px;
+            color: #fafafa;
+            cursor: pointer;
+            transition: border-color 0.15s, background-color 0.15s, transform 0.1s;
+          }
+
+          #iit-routine-wrapper .ir-btn:hover:not(:disabled) {
+            background: #27272a;
+            border-color: #6366f1;
+            transform: translateY(-1px);
+          }
+
+          #iit-routine-wrapper .ir-btn:disabled {
+            opacity: 0.45;
+            cursor: not-allowed;
+          }
+
+          #iit-routine-wrapper .ir-btn-title {
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: #fafafa;
+          }
+
+          #iit-routine-wrapper .ir-btn-meta {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.7rem;
+            color: #a1a1aa;
+            margin-top: 3px;
+          }
+
+          #iit-routine-wrapper .ir-summary {
+            display: none;
+            margin-top: 16px;
+            padding: 16px;
+            background: rgba(99, 102, 241, 0.1);
+            border: 1px solid rgba(99, 102, 241, 0.35);
+            border-radius: 12px;
+            text-align: center;
+          }
+
+          #iit-routine-wrapper .ir-summary.active {
+            display: block;
+          }
+
+          #iit-routine-wrapper .ir-restart-btn {
+            margin-top: 12px;
+            padding: 9px 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #09090b;
+            background: #fafafa;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+          }
+
+          #iit-routine-wrapper .ir-restart-btn:hover {
+            background: #e4e4e7;
+          }
+        </style>
+
+        <div class="ir-top-bar">
+          <div id="ir-clock" class="ir-time-badge">Day 1 / 7 · 06:00 AM</div>
+          <div class="ir-badge-group">
+            <div id="ir-groceries" class="ir-pantry-badge">Groceries: 0</div>
+            <div id="ir-prep" class="ir-score-badge">IIT Prep Score: 0</div>
+          </div>
+        </div>
+
+        <div class="ir-stats">
+          <div class="ir-stat-card">
+            <div class="ir-stat-header"><span>Energy</span><span id="ir-val-energy">75%</span></div>
+            <div class="ir-bar-bg"><div id="ir-bar-energy" class="ir-bar-fill" style="width:75%; background:#f59e0b;"></div></div>
+          </div>
+          <div class="ir-stat-card">
+            <div class="ir-stat-header"><span>Focus</span><span id="ir-val-focus">65%</span></div>
+            <div class="ir-bar-bg"><div id="ir-bar-focus" class="ir-bar-fill" style="width:65%; background:#6366f1;"></div></div>
+          </div>
+          <div class="ir-stat-card">
+            <div class="ir-stat-header"><span>Calmness</span><span id="ir-val-calm">60%</span></div>
+            <div class="ir-bar-bg"><div id="ir-bar-calm" class="ir-bar-fill" style="width:60%; background:#10b981;"></div></div>
+          </div>
+        </div>
+
+        <div class="ir-canvas-wrap">
+          <div id="ir-scene-tag" class="ir-activity-label">Morning Ready · Room</div>
+          <div id="ir-synergy-tag" class="ir-synergy-tag">Study Multiplier: 1.25x</div>
+          <canvas id="ir-canvas" width="640" height="220"></canvas>
+        </div>
+
+        <div id="ir-log" class="ir-log">6:00 AM — A fresh morning. Higher Energy powers faster pushups and sharper JEE study.</div>
+
+        <div id="ir-actions" class="ir-actions">
+          <button type="button" class="ir-btn" data-act="run">
+            <span class="ir-btn-title">🏃 Morning Run (1h)</span>
+            <span class="ir-btn-meta">-15 Energy · +14 Focus · +8 Calm</span>
+          </button>
+          <button type="button" class="ir-btn" data-act="exercise">
+            <span class="ir-btn-title">💪 Pushups &amp; Core (1h)</span>
+            <span id="ir-pushup-meta" class="ir-btn-meta">34 Reps · +12 Focus · +9 Calm</span>
+          </button>
+          <button type="button" class="ir-btn" data-act="meditate">
+            <span class="ir-btn-title">🧘 Meditation (1h)</span>
+            <span class="ir-btn-meta">+5 Energy · +15 Focus · +22 Calm</span>
+          </button>
+          <button type="button" class="ir-btn" data-act="market">
+            <span class="ir-btn-title">🛒 Go to Market (1h)</span>
+            <span class="ir-btn-meta">-10 Energy · +8 Calm · +1 Grocery</span>
+          </button>
+          <button type="button" class="ir-btn" data-act="cook">
+            <span class="ir-btn-title">🍳 Cook Healthy Meal (1h)</span>
+            <span id="ir-cook-meta" class="ir-btn-meta">+28 Energy · +5 Focus · +8 Calm</span>
+          </button>
+          <button type="button" class="ir-btn" data-act="study">
+            <span class="ir-btn-title">📚 IIT Study Session (2h)</span>
+            <span class="ir-btn-meta">-25 Energy · -12 Calm · +IIT Prep</span>
+          </button>
+          <button type="button" class="ir-btn" data-act="sleep">
+            <span class="ir-btn-title">😴 Sleep / Next Day</span>
+            <span class="ir-btn-meta">Restores Energy to 85% · Next Day</span>
+          </button>
+        </div>
+
+        <div id="ir-summary" class="ir-summary">
+          <h3 id="ir-rank-title" style="font-size:1.15rem; font-weight:700; color:#fff;">Week Complete!</h3>
+          <p id="ir-rank-desc" style="font-size:0.88rem; color:#d4d4d8; margin-top:6px;"></p>
+          <button type="button" id="ir-restart" class="ir-restart-btn">Start New 7-Day Cycle</button>
+        </div>
+
+        <script>
+          (function () {
+            const root = document.getElementById('iit-routine-wrapper');
+            const canvas = root.querySelector('#ir-canvas');
+            const ctx = canvas.getContext('2d');
+
+            const clockEl = root.querySelector('#ir-clock');
+            const groceriesEl = root.querySelector('#ir-groceries');
+            const prepEl = root.querySelector('#ir-prep');
+            const valEnergy = root.querySelector('#ir-val-energy');
+            const valFocus = root.querySelector('#ir-val-focus');
+            const valCalm = root.querySelector('#ir-val-calm');
+            const barEnergy = root.querySelector('#ir-bar-energy');
+            const barFocus = root.querySelector('#ir-bar-focus');
+            const barCalm = root.querySelector('#ir-bar-calm');
+            const sceneTag = root.querySelector('#ir-scene-tag');
+            const synergyTag = root.querySelector('#ir-synergy-tag');
+            const pushupMeta = root.querySelector('#ir-pushup-meta');
+            const cookMeta = root.querySelector('#ir-cook-meta');
+            const logEl = root.querySelector('#ir-log');
+            const actionBtns = root.querySelectorAll('.ir-btn');
+            const summaryBox = root.querySelector('#ir-summary');
+            const rankTitle = root.querySelector('#ir-rank-title');
+            const rankDesc = root.querySelector('#ir-rank-desc');
+            const restartBtn = root.querySelector('#ir-restart');
+
+            let state = {
+              day: 1,
+              hour: 6,
+              energy: 75,
+              focus: 65,
+              calm: 60,
+              groceries: 0,
+              prep: 0,
+              activity: 'idle',
+              finished: false,
+              pushupPhase: 0,
+              pushupReps: 0,
+              lastPeak: false
+            };
+
+            const clamp = (v, min, max) => Math.max(min, Math.min(max, Math.round(v)));
+
+            function formatHour(h) {
+              const period = h >= 12 && h < 24 ? 'PM' : 'AM';
+              const displayH = h % 12 === 0 ? 12 : h % 12;
+              return `${String(displayH).padStart(2, '0')}:00 ${period}`;
+            }
+
+            function getStudyMultiplier() {
+              if (state.energy < 25) return 0.55;
+              if (state.focus >= 75 && state.calm >= 70) return 1.5;
+              if (state.focus >= 60 && state.calm >= 55) return 1.25;
+              return 1.0;
+            }
+
+            function getPushupMetrics(energyVal) {
+              const ratio = Math.max(0.1, energyVal / 100);
+              const reps = Math.max(4, Math.round(energyVal * 0.45));
+              const focusGain = Math.max(3, Math.round(16 * ratio));
+              const calmGain = Math.max(2, Math.round(12 * ratio));
+              const energyCost = Math.max(8, Math.round(20 * ratio));
+              return { ratio, reps, focusGain, calmGain, energyCost };
+            }
+
+            function updateUI() {
+              clockEl.textContent = `Day ${state.day} / 7 · ${formatHour(state.hour)}`;
+              groceriesEl.textContent = `Groceries: ${state.groceries}`;
+              prepEl.textContent = `IIT Prep Score: ${state.prep}`;
+
+              valEnergy.textContent = `${state.energy}%`;
+              valFocus.textContent = `${state.focus}%`;
+              valCalm.textContent = `${state.calm}%`;
+
+              barEnergy.style.width = `${state.energy}%`;
+              barFocus.style.width = `${state.focus}%`;
+              barCalm.style.width = `${state.calm}%`;
+
+              const pm = getPushupMetrics(state.energy);
+              pushupMeta.textContent = `${pm.reps} Reps · +${pm.focusGain} Focus · +${pm.calmGain} Calm`;
+
+              cookMeta.textContent = state.groceries > 0
+                ? '+38 Energy · +10 Focus · Fresh Boost!'
+                : '+28 Energy · +5 Focus · +8 Calm';
+
+              const mult = getStudyMultiplier();
+              synergyTag.textContent = state.energy < 25
+                ? 'Low Energy Penalty: 0.55x'
+                : `Study Multiplier: ${mult.toFixed(2)}x`;
+
+              actionBtns.forEach(btn => {
+                const act = btn.dataset.act;
+                if (state.finished) {
+                  btn.disabled = true;
+                  return;
+                }
+                if (act === 'sleep') {
+                  btn.disabled = false;
+                } else {
+                  const cost = act === 'study' ? 2 : 1;
+                  btn.disabled = state.hour + cost > 23;
+                }
+              });
+            }
+
+            function advanceDay() {
+              if (state.day >= 7) {
+                state.finished = true;
+                state.activity = 'study';
+                sceneTag.textContent = 'Mock Test Results · Day 7 Complete';
+                summaryBox.classList.add('active');
+
+                let rank = 'Consistent Learner';
+                let note = 'You completed the 7-day cycle. Keep balancing fitness and deep focus to climb higher!';
+                if (state.prep >= 720) {
+                  rank = 'AIR Top 100 Contender 🏆';
+                  note = 'Elite discipline! High focus, calm mind, and steady daily study propelled your IIT score.';
+                } else if (state.prep >= 480) {
+                  rank = 'IIT Qualified Pace 🎯';
+                  note = 'Strong momentum across Physics, Chemistry, and Maths with healthy recovery habits.';
+                }
+                rankTitle.textContent = `${rank} — Final Score: ${state.prep}`;
+                rankDesc.textContent = note;
+                logEl.textContent = '7-day preparation cycle finished! Review your rank below.';
+                updateUI();
+                return;
+              }
+
+              state.day += 1;
+              state.hour = 6;
+              state.energy = clamp(Math.max(state.energy + 45, 85), 0, 100);
+              state.calm = clamp(state.calm + 10, 0, 100);
+              state.activity = 'sleep';
+              sceneTag.textContent = `Day ${state.day} Morning · Refreshed`;
+              logEl.textContent = `Slept well! Woke up on Day ${state.day} at 6:00 AM with ${state.energy}% energy.`;
+              updateUI();
+            }
+
+            function performAction(act) {
+              if (state.finished) return;
+
+              if (act === 'sleep') {
+                advanceDay();
+                return;
+              }
+
+              if (act === 'run') {
+                if (state.energy < 15) {
+                  logEl.textContent = 'Too exhausted to run! Cook a healthy meal or sleep first.';
+                  return;
+                }
+                state.hour += 1;
+                state.energy = clamp(state.energy - 15, 0, 100);
+                state.focus = clamp(state.focus + 14, 0, 100);
+                state.calm = clamp(state.calm + 8, 0, 100);
+                state.activity = 'run';
+                sceneTag.textContent = 'Outdoor Track · Morning Run';
+                logEl.textContent = 'Completed a brisk 5km morning run. Oxygen flow boosted Focus (+14) and Calm (+8).';
+              } else if (act === 'exercise') {
+                if (state.energy < 10) {
+                  logEl.textContent = 'Energy critically low (below 10%). Eat or sleep before doing pushups!';
+                  return;
+                }
+                const pm = getPushupMetrics(state.energy);
+                state.hour += 1;
+                state.energy = clamp(state.energy - pm.energyCost, 0, 100);
+                state.focus = clamp(state.focus + pm.focusGain, 0, 100);
+                state.calm = clamp(state.calm + pm.calmGain, 0, 100);
+                state.activity = 'exercise';
+                state.pushupReps = 0;
+                state.pushupPhase = 0;
+                sceneTag.textContent = `Pushups · Power ${Math.round(pm.ratio * 100)}%`;
+                logEl.textContent = `Pumped out ${pm.reps} pushups proportional to Energy! (+${pm.focusGain} Focus, +${pm.calmGain} Calm).`;
+              } else if (act === 'meditate') {
+                state.hour += 1;
+                state.energy = clamp(state.energy + 5, 0, 100);
+                state.focus = clamp(state.focus + 15, 0, 100);
+                state.calm = clamp(state.calm + 22, 0, 100);
+                state.activity = 'meditate';
+                sceneTag.textContent = 'Quiet Corner · Mindfulness Meditation';
+                logEl.textContent = '1 hour of deep breathing cleared exam stress (+22 Calm, +15 Focus).';
+              } else if (act === 'market') {
+                if (state.energy < 10) {
+                  logEl.textContent = 'Too tired to walk to the market! Rest or eat a snack first.';
+                  return;
+                }
+                state.hour += 1;
+                state.energy = clamp(state.energy - 10, 0, 100);
+                state.calm = clamp(state.calm + 8, 0, 100);
+                state.groceries += 1;
+                state.activity = 'market';
+                sceneTag.textContent = 'Local Market · Fresh Groceries';
+                logEl.textContent = 'Picked up fresh veggies, fruits & paneer from the market (+1 Grocery stock, +8 Calm).';
+              } else if (act === 'cook') {
+                state.hour += 1;
+                if (state.groceries > 0) {
+                  state.groceries -= 1;
+                  state.energy = clamp(state.energy + 38, 0, 100);
+                  state.focus = clamp(state.focus + 10, 0, 100);
+                  state.calm = clamp(state.calm + 10, 0, 100);
+                  logEl.textContent = 'Cooked a farm-fresh meal using market groceries! (+38 Energy, +10 Focus, +10 Calm).';
+                } else {
+                  state.energy = clamp(state.energy + 28, 0, 100);
+                  state.focus = clamp(state.focus + 5, 0, 100);
+                  state.calm = clamp(state.calm + 8, 0, 100);
+                  logEl.textContent = 'Cooked a clean high-protein pantry meal (+28 Energy, +5 Focus). Tip: Visit the market for a bigger boost!';
+                }
+                state.activity = 'cook';
+                sceneTag.textContent = 'Kitchen · Cooking Nutritious Meal';
+              } else if (act === 'study') {
+                const mult = getStudyMultiplier();
+                const topics = ['Rotational Mechanics', 'Organic Reaction Mechanisms', 'Definite Integration', 'Electrostatics', 'Coordinate Geometry'];
+                const topic = topics[(state.day + state.hour) % topics.length];
+                const gained = Math.round((45 + state.focus * 0.45) * mult);
+
+                state.hour += 2;
+                state.prep += gained;
+                state.energy = clamp(state.energy - 25, 0, 100);
+                state.focus = clamp(state.focus - 10, 0, 100);
+                state.calm = clamp(state.calm - 12, 0, 100);
+                state.activity = 'study';
+                sceneTag.textContent = `Study Desk · ${topic}`;
+                logEl.textContent = `Solved ${topic} problems for 2h (+${gained} IIT Prep at ${mult.toFixed(2)}x synergy).`;
+              }
+
+              if (state.hour >= 23) {
+                logEl.textContent += ' It is 11:00 PM — time to sleep for the next day.';
+              }
+              updateUI();
+            }
+
+            let tick = 0;
+            function drawScene() {
+              tick += 0.06;
+              const w = canvas.width;
+              const h = canvas.height;
+              ctx.clearRect(0, 0, w, h);
+
+              const grad = ctx.createLinearGradient(0, 0, 0, h);
+              if (state.activity === 'run') {
+                grad.addColorStop(0, '#1e1b4b');
+                grad.addColorStop(1, '#09090b');
+              } else if (state.activity === 'meditate') {
+                grad.addColorStop(0, '#064e3b');
+                grad.addColorStop(1, '#09090b');
+              } else if (state.activity === 'market') {
+                grad.addColorStop(0, '#451a03');
+                grad.addColorStop(1, '#09090b');
+              } else {
+                grad.addColorStop(0, '#18181b');
+                grad.addColorStop(1, '#09090b');
+              }
+              ctx.fillStyle = grad;
+              ctx.fillRect(0, 0, w, h);
+
+              ctx.strokeStyle = '#27272a';
+              ctx.lineWidth = 2;
+              ctx.beginPath();
+              ctx.moveTo(0, 182);
+              ctx.lineTo(w, 182);
+              ctx.stroke();
+
+              const cx = w / 2;
+              const groundY = 182;
+
+              ctx.lineCap = 'round';
+              ctx.lineJoin = 'round';
+
+              if (state.activity === 'run') {
+                ctx.fillStyle = '#4f46e5';
+                for (let i = 0; i < 8; i++) {
+                  const dx = ((i * 95 - tick * 65) % (w + 95) + (w + 95)) % (w + 95) - 40;
+                  ctx.fillRect(dx, 190, 42, 4);
+                }
+                const bounce = Math.abs(Math.sin(tick * 3)) * 8;
+                const stride = Math.sin(tick * 3) * 18;
+                drawStickBoy(cx, groundY - bounce, {
+                  headY: -62,
+                  lean: 8,
+                  armL: -stride,
+                  armR: stride,
+                  legL: stride,
+                  legR: -stride
+                });
+              } else if (state.activity === 'exercise') {
+                const energyRatio = Math.max(0.15, state.energy / 100);
+                const speed = 0.03 + energyRatio * 0.14;
+                const amplitude = 4 + energyRatio * 14;
+
+                state.pushupPhase += speed;
+                const wave = Math.sin(state.pushupPhase);
+
+                if (wave < -0.85 && !state.lastPeak) {
+                  state.pushupReps += 1;
+                  state.lastPeak = true;
+                } else if (wave > 0.2) {
+                  state.lastPeak = false;
+                }
+
+                const pushDrop = (wave + 1) * (amplitude / 2);
+
+                ctx.fillStyle = '#312e81';
+                ctx.fillRect(cx - 75, groundY - 4, 150, 4);
+
+                ctx.fillStyle = 'rgba(24, 24, 27, 0.9)';
+                ctx.fillRect(cx - 85, 46, 170, 26);
+                ctx.strokeStyle = '#3f3f46';
+                ctx.lineWidth = 1;
+                ctx.strokeRect(cx - 85, 46, 170, 26);
+
+                ctx.fillStyle = energyRatio > 0.5 ? '#34d399' : '#f59e0b';
+                ctx.font = '600 11px JetBrains Mono, monospace';
+                ctx.textAlign = 'center';
+                ctx.fillText(`POWER ${state.energy}% · LIVE REPS: ${state.pushupReps}`, cx, 63);
+                ctx.textAlign = 'left';
+
+                ctx.strokeStyle = '#fafafa';
+                ctx.lineWidth = 4;
+                ctx.beginPath();
+                ctx.moveTo(cx - 44, groundY - 6);
+                ctx.lineTo(cx + 25, groundY - 28 + pushDrop);
+                ctx.stroke();
+
+                const shoulderX = cx + 20;
+                const shoulderY = groundY - 26 + pushDrop;
+                const elbowX = shoulderX - (pushDrop * 0.45);
+                const elbowY = (shoulderY + (groundY - 4)) / 2;
+
+                ctx.beginPath();
+                ctx.moveTo(shoulderX, shoulderY);
+                ctx.lineTo(elbowX, elbowY);
+                ctx.lineTo(shoulderX, groundY - 4);
+                ctx.stroke();
+
+                ctx.fillStyle = energyRatio > 0.5 ? '#818cf8' : '#f59e0b';
+                ctx.beginPath();
+                ctx.arc(cx + 38, groundY - 32 + pushDrop, 10, 0, Math.PI * 2);
+                ctx.fill();
+              } else if (state.activity === 'meditate') {
+                const pulse = 36 + Math.sin(tick * 1.4) * 12;
+                ctx.strokeStyle = 'rgba(52, 211, 153, 0.35)';
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                ctx.arc(cx, groundY - 34, pulse, 0, Math.PI * 2);
+                ctx.stroke();
+
+                ctx.strokeStyle = '#fafafa';
+                ctx.lineWidth = 4;
+                ctx.beginPath();
+                ctx.moveTo(cx, groundY - 46);
+                ctx.lineTo(cx, groundY - 14);
+                ctx.moveTo(cx - 24, groundY - 6);
+                ctx.lineTo(cx + 24, groundY - 6);
+                ctx.moveTo(cx, groundY - 38);
+                ctx.lineTo(cx - 20, groundY - 16);
+                ctx.moveTo(cx, groundY - 38);
+                ctx.lineTo(cx + 20, groundY - 16);
+                ctx.stroke();
+
+                ctx.fillStyle = '#34d399';
+                ctx.beginPath();
+                ctx.arc(cx, groundY - 60, 11, 0, Math.PI * 2);
+                ctx.fill();
+              } else if (state.activity === 'market') {
+                const stallX = cx + 45;
+                ctx.fillStyle = '#27272a';
+                ctx.fillRect(stallX, groundY - 42, 84, 42);
+
+                for (let s = 0; s < 6; s++) {
+                  ctx.fillStyle = s % 2 === 0 ? '#f59e0b' : '#b45309';
+                  ctx.fillRect(stallX - 6 + s * 16, groundY - 78, 16, 12);
+                }
+                ctx.strokeStyle = '#52525b';
+                ctx.lineWidth = 3;
+                ctx.beginPath();
+                ctx.moveTo(stallX + 4, groundY - 66);
+                ctx.lineTo(stallX + 4, groundY - 42);
+                ctx.moveTo(stallX + 80, groundY - 66);
+                ctx.lineTo(stallX + 80, groundY - 42);
+                ctx.stroke();
+
+                ctx.fillStyle = '#10b981';
+                ctx.beginPath();
+                ctx.arc(stallX + 22, groundY - 46, 6, 0, Math.PI * 2);
+                ctx.arc(stallX + 34, groundY - 46, 6, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.fillStyle = '#ef4444';
+                ctx.beginPath();
+                ctx.arc(stallX + 54, groundY - 46, 6, 0, Math.PI * 2);
+                ctx.arc(stallX + 66, groundY - 46, 6, 0, Math.PI * 2);
+                ctx.fill();
+
+                const walk = Math.sin(tick * 2.2) * 10;
+                const bob = Math.abs(Math.sin(tick * 2.2)) * 3;
+                const boyX = cx - 28;
+                drawStickBoy(boyX, groundY - bob, {
+                  headY: -64,
+                  lean: 3,
+                  armL: -walk * 0.6,
+                  armR: 14,
+                  legL: walk,
+                  legR: -walk
+                });
+
+                const handX = boyX + 14;
+                const handY = groundY - bob - 24;
+                ctx.fillStyle = '#fbbf24';
+                ctx.fillRect(handX - 7, handY + 2, 16, 18);
+                ctx.strokeStyle = '#fde68a';
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                ctx.arc(handX + 1, handY + 2, 5, Math.PI, 0);
+                ctx.stroke();
+              } else if (state.activity === 'cook') {
+                ctx.fillStyle = '#27272a';
+                ctx.fillRect(cx + 15, groundY - 46, 68, 46);
+                ctx.strokeStyle = '#a1a1aa';
+                ctx.lineWidth = 3;
+                ctx.beginPath();
+                ctx.moveTo(cx + 10, groundY - 48);
+                ctx.lineTo(cx + 55, groundY - 48);
+                ctx.stroke();
+
+                ctx.strokeStyle = 'rgba(244, 244, 245, 0.45)';
+                ctx.lineWidth = 2;
+                for (let s = 0; s < 3; s++) {
+                  const sy = groundY - 56 - ((tick * 18 + s * 14) % 34);
+                  const sx = cx + 32 + s * 10 + Math.sin(tick * 2 + s) * 3;
+                  ctx.beginPath();
+                  ctx.arc(sx, sy, 3, 0, Math.PI * 2);
+                  ctx.stroke();
+                }
+
+                drawStickBoy(cx - 12, groundY, {
+                  headY: -64,
+                  lean: 3,
+                  armL: -8,
+                  armR: 16 + Math.sin(tick * 3) * 4,
+                  legL: -5,
+                  legR: 5
+                });
+              } else if (state.activity === 'study') {
+                ctx.fillStyle = '#27272a';
+                ctx.fillRect(cx - 20, groundY - 42, 95, 6);
+                ctx.fillRect(cx + 62, groundY - 42, 6, 42);
+
+                ctx.fillStyle = 'rgba(99, 102, 241, 0.14)';
+                ctx.beginPath();
+                ctx.moveTo(cx + 54, groundY - 76);
+                ctx.lineTo(cx + 12, groundY - 42);
+                ctx.lineTo(cx + 72, groundY - 42);
+                ctx.closePath();
+                ctx.fill();
+
+                ctx.fillStyle = 'rgba(129, 140, 248, 0.7)';
+                ctx.font = '12px JetBrains Mono, monospace';
+                ctx.fillText('∫ e^x dx', cx - 120, 72 + Math.sin(tick) * 4);
+                ctx.fillText('F = dp/dt', cx + 95, 86 + Math.cos(tick) * 4);
+
+                ctx.strokeStyle = '#fafafa';
+                ctx.lineWidth = 4;
+                ctx.beginPath();
+                ctx.moveTo(cx - 26, groundY - 48);
+                ctx.lineTo(cx - 26, groundY - 22);
+                ctx.lineTo(cx - 6, groundY - 22);
+                ctx.lineTo(cx - 6, groundY);
+                ctx.moveTo(cx - 26, groundY - 42);
+                ctx.lineTo(cx + 4 + Math.sin(tick * 4) * 4, groundY - 44);
+                ctx.stroke();
+
+                ctx.fillStyle = '#818cf8';
+                ctx.beginPath();
+                ctx.arc(cx - 22, groundY - 62, 11, 0, Math.PI * 2);
+                ctx.fill();
+              } else {
+                const breathe = Math.sin(tick * 1.5) * 2;
+                drawStickBoy(cx, groundY, {
+                  headY: -64 + breathe,
+                  lean: 0,
+                  armL: -10,
+                  armR: 10,
+                  legL: -8,
+                  legR: 8
+                });
+              }
+
+              requestAnimationFrame(drawScene);
+            }
+
+            function drawStickBoy(x, y, pose) {
+              ctx.strokeStyle = '#fafafa';
+              ctx.lineWidth = 4;
+
+              ctx.beginPath();
+              ctx.moveTo(x + pose.lean, y - 50);
+              ctx.lineTo(x, y - 24);
+              ctx.stroke();
+
+              ctx.beginPath();
+              ctx.moveTo(x, y - 24);
+              ctx.lineTo(x + pose.legL, y);
+              ctx.moveTo(x, y - 24);
+              ctx.lineTo(x + pose.legR, y);
+              ctx.stroke();
+
+              ctx.beginPath();
+              ctx.moveTo(x + pose.lean * 0.7, y - 44);
+              ctx.lineTo(x + pose.armL, y - 24);
+              ctx.moveTo(x + pose.lean * 0.7, y - 44);
+              ctx.lineTo(x + pose.armR, y - 24);
+              ctx.stroke();
+
+              ctx.fillStyle = '#818cf8';
+              ctx.beginPath();
+              ctx.arc(x + pose.lean * 1.2, y + pose.headY, 11, 0, Math.PI * 2);
+              ctx.fill();
+            }
+
+            actionBtns.forEach(btn => {
+              btn.addEventListener('click', () => performAction(btn.dataset.act));
+            });
+
+            restartBtn.addEventListener('click', () => {
+              state = {
+                day: 1,
+                hour: 6,
+                energy: 75,
+                focus: 65,
+                calm: 60,
+                groceries: 0,
+                prep: 0,
+                activity: 'idle',
+                finished: false,
+                pushupPhase: 0,
+                pushupReps: 0,
+                lastPeak: false
+              };
+              summaryBox.classList.remove('active');
+              sceneTag.textContent = 'Morning Ready · Room';
+              logEl.textContent = '6:00 AM — A fresh morning. Higher Energy powers faster pushups and sharper JEE study.';
+              updateUI();
+            });
+
+            updateUI();
+            drawScene();
+          })();
+        </script>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+<!-- Game 01: Mayank: Coming Back From Home Story Game -->
+  <section id="mayank-story-playground" class="border-t border-zinc-800/80">
+    <div class="mx-auto max-w-5xl px-6 py-20">
+      <div class="text-center">
+        <span class="rounded-full border border-amber-500/30 bg-amber-500/10 px-3 py-1 font-mono text-xs text-amber-300">
+          Game 02 · Story Sim
+        </span>
+        <h2 class="mt-3 text-2xl font-bold tracking-tight text-white">Mayank: Miles From Home</h2>
+      </div>
+
+      <div id="mayank-home-wrapper">
+        <style>
+          #mayank-home-wrapper {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            color: #fafafa;
+            max-width: 680px;
+            margin: 28px auto 0;
+            background-color: #18181b;
+            border: 1px solid #27272a;
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+          }
+
+          #mayank-home-wrapper .mk-top-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid #27272a;
+            margin-bottom: 16px;
+          }
+
+          #mayank-home-wrapper .mk-day-badge {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: #818cf8;
+            background: rgba(99, 102, 241, 0.12);
+            border: 1px solid rgba(99, 102, 241, 0.3);
+            padding: 6px 12px;
+            border-radius: 8px;
+          }
+
+          #mayank-home-wrapper .mk-study-badge {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: #34d399;
+            background: rgba(16, 185, 129, 0.12);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            padding: 6px 12px;
+            border-radius: 8px;
+          }
+
+          #mayank-home-wrapper .mk-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-bottom: 16px;
+          }
+
+          #mayank-home-wrapper .mk-stat-card {
+            background: #09090b;
+            border: 1px solid #27272a;
+            border-radius: 10px;
+            padding: 10px 12px;
+          }
+
+          #mayank-home-wrapper .mk-stat-header {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: #a1a1aa;
+            margin-bottom: 6px;
+          }
+
+          #mayank-home-wrapper .mk-bar-bg {
+            width: 100%;
+            height: 7px;
+            background: #27272a;
+            border-radius: 999px;
+            overflow: hidden;
+          }
+
+          #mayank-home-wrapper .mk-bar-fill {
+            height: 100%;
+            border-radius: 999px;
+            transition: width 0.35s ease;
+          }
+
+          #mayank-home-wrapper .mk-canvas-wrap {
+            position: relative;
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #27272a;
+            background: #09090b;
+            margin-bottom: 14px;
+          }
+
+          #mayank-home-wrapper canvas {
+            display: block;
+            width: 100%;
+            height: 240px;
+          }
+
+          #mayank-home-wrapper .mk-location-tag {
+            position: absolute;
+            top: 10px;
+            left: 12px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.75rem;
+            color: #e4e4e7;
+            background: rgba(9, 9, 11, 0.82);
+            border: 1px solid #27272a;
+            padding: 4px 10px;
+            border-radius: 6px;
+          }
+
+          #mayank-home-wrapper .mk-mood-tag {
+            position: absolute;
+            top: 10px;
+            right: 12px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.72rem;
+            padding: 4px 10px;
+            border-radius: 6px;
+            background: rgba(56, 189, 248, 0.14);
+            border: 1px solid rgba(56, 189, 248, 0.35);
+            color: #7dd3fc;
+          }
+
+          #mayank-home-wrapper .mk-thought-box {
+            font-style: italic;
+            font-size: 0.84rem;
+            color: #c7d2fe;
+            background: rgba(99, 102, 241, 0.08);
+            border: 1px solid rgba(99, 102, 241, 0.25);
+            border-radius: 8px;
+            padding: 9px 14px;
+            margin-bottom: 10px;
+          }
+
+          #mayank-home-wrapper .mk-log {
+            font-size: 0.85rem;
+            color: #d4d4d8;
+            background: #09090b;
+            border: 1px solid #27272a;
+            border-radius: 8px;
+            padding: 10px 14px;
+            margin-bottom: 16px;
+            min-height: 44px;
+            display: flex;
+            align-items: center;
+          }
+
+          #mayank-home-wrapper .mk-actions {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 10px;
+          }
+
+          #mayank-home-wrapper .mk-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            text-align: left;
+            padding: 10px 12px;
+            background: #09090b;
+            border: 1px solid #27272a;
+            border-radius: 10px;
+            color: #fafafa;
+            cursor: pointer;
+            transition: border-color 0.15s, background-color 0.15s, transform 0.1s;
+          }
+
+          #mayank-home-wrapper .mk-btn:hover:not(:disabled) {
+            background: #27272a;
+            border-color: #6366f1;
+            transform: translateY(-1px);
+          }
+
+          #mayank-home-wrapper .mk-btn:disabled {
+            opacity: 0.4;
+            cursor: not-allowed;
+          }
+
+          #mayank-home-wrapper .mk-btn-title {
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: #fafafa;
+          }
+
+          #mayank-home-wrapper .mk-btn-meta {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.7rem;
+            color: #a1a1aa;
+            margin-top: 3px;
+          }
+
+          #mayank-home-wrapper .mk-summary {
+            display: none;
+            margin-top: 16px;
+            padding: 16px;
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.35);
+            border-radius: 12px;
+            text-align: center;
+          }
+
+          #mayank-home-wrapper .mk-summary.active {
+            display: block;
+          }
+
+          #mayank-home-wrapper .mk-restart-btn {
+            margin-top: 12px;
+            padding: 9px 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #09090b;
+            background: #fafafa;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+          }
+
+          #mayank-home-wrapper .mk-restart-btn:hover {
+            background: #e4e4e7;
+          }
+        </style>
+
+        <div class="mk-top-bar">
+          <div id="mk-day-badge" class="mk-day-badge">At Home · Warm &amp; Happy</div>
+          <div id="mk-study-badge" class="mk-study-badge">Study Progress: 0 pts</div>
+        </div>
+
+        <div class="mk-stats">
+          <div class="mk-stat-card">
+            <div class="mk-stat-header"><span>Comfort / Mood</span><span id="mk-val-mood">95%</span></div>
+            <div class="mk-bar-bg"><div id="mk-bar-mood" class="mk-bar-fill" style="width:95%; background:#10b981;"></div></div>
+          </div>
+          <div class="mk-stat-card">
+            <div class="mk-stat-header"><span>Homesickness</span><span id="mk-val-miss">5%</span></div>
+            <div class="mk-bar-bg"><div id="mk-bar-miss" class="mk-bar-fill" style="width:5%; background:#38bdf8;"></div></div>
+          </div>
+          <div class="mk-stat-card">
+            <div class="mk-stat-header"><span>Focus</span><span id="mk-val-focus">80%</span></div>
+            <div class="mk-bar-bg"><div id="mk-bar-focus" class="mk-bar-fill" style="width:80%; background:#6366f1;"></div></div>
+          </div>
+        </div>
+
+        <div class="mk-canvas-wrap">
+          <div id="mk-loc-tag" class="mk-location-tag">Mayank’s Home · Family Time</div>
+          <div id="mk-mood-tag" class="mk-mood-tag">Mood: Smiling 😊</div>
+          <canvas id="mk-canvas" width="640" height="240"></canvas>
+        </div>
+
+        <div id="mk-thought" class="mk-thought-box">💭 Mayank’s Mind: "Sitting at home with Mom &amp; Dad feels so peaceful. I wish time would slow down."</div>
+        <div id="mk-log" class="mk-log">Mayank is enjoying home-cooked food and laughter at home. Whenever you're ready, return to the hostel/study room.</div>
+
+        <div id="mk-actions" class="mk-actions">
+          <button type="button" class="mk-btn" data-act="return_hostel">
+            <span class="mk-btn-title">🎒 Return From Home</span>
+            <span class="mk-btn-meta">Leave home → Starts Day 1 away</span>
+          </button>
+          <button type="button" class="mk-btn" data-act="study" disabled>
+            <span class="mk-btn-title">📚 Study While Missing Home</span>
+            <span class="mk-btn-meta">+Study Pts · +Focus · Thinks of home</span>
+          </button>
+          <button type="button" class="mk-btn" data-act="call_home" disabled>
+            <span class="mk-btn-title">📞 Call Mom &amp; Dad</span>
+            <span class="mk-btn-meta">-18 Homesickness · +14 Mood</span>
+          </button>
+          <button type="button" class="mk-btn" data-act="walk_reflect" disabled>
+            <span class="mk-btn-title">🎧 Evening Walk &amp; Music</span>
+            <span class="mk-btn-meta">-15 Homesickness · +12 Focus</span>
+          </button>
+          <button type="button" class="mk-btn" data-act="next_day" disabled>
+            <span class="mk-btn-title">🌙 Sleep &amp; Pass a Day</span>
+            <span class="mk-btn-meta">Time heals · Advances 1 day</span>
+          </button>
+          <button type="button" class="mk-btn" data-act="visit_home">
+            <span class="mk-btn-title">🏡 Go Visit Home Again</span>
+            <span class="mk-btn-meta">Spend joyful time with family</span>
+          </button>
+        </div>
+
+        <div id="mk-summary" class="mk-summary">
+          <h3 style="font-size:1.12rem; font-weight:700; color:#fff;">Mayank Feels Strong &amp; Settled Again 💙</h3>
+          <p id="mk-summary-text" style="font-size:0.88rem; color:#d4d4d8; margin-top:6px;"></p>
+          <button type="button" id="mk-restart" class="mk-restart-btn">Replay Story From Home</button>
+        </div>
+
+        <script>
+          (function () {
+            const root = document.getElementById('mayank-home-wrapper');
+            const canvas = root.querySelector('#mk-canvas');
+            const ctx = canvas.getContext('2d');
+
+            const dayBadge = root.querySelector('#mk-day-badge');
+            const studyBadge = root.querySelector('#mk-study-badge');
+            const valMood = root.querySelector('#mk-val-mood');
+            const valMiss = root.querySelector('#mk-val-miss');
+            const valFocus = root.querySelector('#mk-val-focus');
+            const barMood = root.querySelector('#mk-bar-mood');
+            const barMiss = root.querySelector('#mk-bar-miss');
+            const barFocus = root.querySelector('#mk-bar-focus');
+            const locTag = root.querySelector('#mk-loc-tag');
+            const moodTag = root.querySelector('#mk-mood-tag');
+            const thoughtEl = root.querySelector('#mk-thought');
+            const logEl = root.querySelector('#mk-log');
+            const btns = root.querySelectorAll('.mk-btn');
+            const summaryBox = root.querySelector('#mk-summary');
+            const summaryText = root.querySelector('#mk-summary-text');
+            const restartBtn = root.querySelector('#mk-restart');
+
+            const HOME_MEMORIES = [
+              "Mom's warm parathas & evening chai on the balcony...",
+              "Dad's voice telling me, 'Focus on your dream, we are proud of you.'",
+              "My quiet bedroom window at home and family laughter at dinner...",
+              "Packing my bag at the doorway while everyone waved goodbye..."
+            ];
+
+            let state = {
+              atHome: true,
+              daysAway: 0,
+              mood: 95,
+              homesickness: 5,
+              focus: 80,
+              studyPts: 0,
+              activity: 'home',
+              memoryIndex: 0,
+              recoveredShown: false
+            };
+
+            const clamp = (v, min, max) => Math.max(min, Math.min(max, Math.round(v)));
+
+            function getThoughtLine() {
+              const mem = HOME_MEMORIES[state.memoryIndex % HOME_MEMORIES.length];
+              if (state.atHome) {
+                return `💭 Mayank’s Mind: "Sitting at home with Mom & Dad feels so peaceful. I wish time would slow down."`;
+              }
+              if (state.daysAway === 1) {
+                return `💭 Mayank’s Mind (Day 1 Back): "The room feels so silent without family... remembering ${mem}"`;
+              }
+              if (state.daysAway === 2) {
+                return `💭 Mayank’s Mind (Day 2 Back): "Still thinking about ${mem} — but opening my books helps me stay strong."`;
+              }
+              return `💭 Mayank’s Mind (Day ${state.daysAway} Back): "I still carry ${mem} in my heart, and now I feel ready to give my best!"`;
+            }
+
+            function updateUI() {
+              if (state.atHome) {
+                dayBadge.textContent = 'At Home · With Family';
+                locTag.textContent = 'Mayank’s Home · Living Room';
+              } else {
+                dayBadge.textContent = `Away From Home · Day ${state.daysAway}`;
+                locTag.textContent = `Hostel Room · Day ${state.daysAway} After Return`;
+              }
+
+              studyBadge.textContent = `Study Progress: ${state.studyPts} pts`;
+
+              valMood.textContent = `${state.mood}%`;
+              valMiss.textContent = `${state.homesickness}%`;
+              valFocus.textContent = `${state.focus}%`;
+
+              barMood.style.width = `${state.mood}%`;
+              barMiss.style.width = `${state.homesickness}%`;
+              barFocus.style.width = `${state.focus}%`;
+
+              if (state.atHome) {
+                moodTag.textContent = 'Mood: Happy at Home 😊';
+              } else if (state.homesickness >= 55) {
+                moodTag.textContent = 'Mood: Crying & Lonely 😢';
+              } else if (state.homesickness >= 30) {
+                moodTag.textContent = 'Mood: Missing Home, Studying 📖';
+              } else {
+                moodTag.textContent = 'Mood: Feeling Well & Focused ✨';
+              }
+
+              thoughtEl.textContent = getThoughtLine();
+
+              btns.forEach(btn => {
+                const act = btn.dataset.act;
+                if (state.atHome) {
+                  btn.disabled = act !== 'return_hostel';
+                } else {
+                  btn.disabled = act === 'return_hostel';
+                }
+              });
+
+              if (!state.atHome && state.daysAway >= 3 && state.homesickness <= 35 && !state.recoveredShown) {
+                state.recoveredShown = true;
+                state.activity = 'recovered';
+                summaryBox.classList.add('active');
+                summaryText.textContent = `After ${state.daysAway} days of missing home while keeping up his studies (${state.studyPts} pts earned), Mayank wiped his tears, felt well again, and turned family memories into motivation.`;
+              }
+            }
+
+            function handleAction(act) {
+              state.memoryIndex += 1;
+
+              if (act === 'visit_home') {
+                state.atHome = true;
+                state.daysAway = 0;
+                state.mood = 96;
+                state.homesickness = 5;
+                state.focus = 80;
+                state.activity = 'home';
+                state.recoveredShown = false;
+                summaryBox.classList.remove('active');
+                logEl.textContent = 'Mayank went back home! Warm hugs, home food, and zero loneliness.';
+                updateUI();
+                return;
+              }
+
+              if (act === 'return_hostel') {
+                state.atHome = false;
+                state.daysAway = 1;
+                state.mood = 28;
+                state.homesickness = 90;
+                state.focus = 42;
+                state.activity = 'crying';
+                logEl.textContent = 'Mayank returned from home. Sitting alone in his room, tears roll down his cheeks as he misses everyone.';
+                updateUI();
+                return;
+              }
+
+              if (act === 'study') {
+                const eff = state.homesickness > 60 ? 0.75 : state.homesickness > 35 ? 1.0 : 1.3;
+                const gained = Math.round((30 + state.focus * 0.4) * eff);
+                state.studyPts += gained;
+                state.focus = clamp(state.focus + 10, 0, 100);
+                state.homesickness = clamp(state.homesickness - 8, 0, 100);
+                state.mood = clamp(state.mood + 6, 0, 100);
+                state.activity = 'studying';
+                logEl.textContent = `Mayank opened his books while thinking of home (+${gained} Study pts). Studying channels his loneliness into purpose.`;
+              } else if (act === 'call_home') {
+                state.homesickness = clamp(state.homesickness - 18, 0, 100);
+                state.mood = clamp(state.mood + 14, 0, 100);
+                state.focus = clamp(state.focus + 5, 0, 100);
+                state.activity = 'calling';
+                logEl.textContent = 'Mayank called home and heard Mom & Dad’s voices. His chest feels lighter (-18 Homesickness, +14 Mood).';
+              } else if (act === 'walk_reflect') {
+                state.homesickness = clamp(state.homesickness - 15, 0, 100);
+                state.mood = clamp(state.mood + 12, 0, 100);
+                state.focus = clamp(state.focus + 12, 0, 100);
+                state.activity = 'walking';
+                logEl.textContent = 'A quiet evening walk helped Mayank clear his head and accept the distance (-15 Homesickness, +12 Focus).';
+              } else if (act === 'next_day') {
+                state.daysAway += 1;
+                const healDrop = state.daysAway === 2 ? 26 : 30;
+                state.homesickness = clamp(state.homesickness - healDrop, 10, 100);
+                state.mood = clamp(state.mood + 22, 0, 100);
+                state.focus = clamp(state.focus + 15, 0, 100);
+
+                if (state.daysAway === 2) {
+                  state.activity = 'studying';
+                  logEl.textContent = 'Day 2 after returning: Mayank still thinks about home often, but the heavy crying has slowed down and he focuses on studying.';
+                } else if (state.daysAway >= 3) {
+                  state.activity = 'recovered';
+                  logEl.textContent = `Day ${state.daysAway} after returning: 2–3 days have passed! Mayank feels well again, smiling calmly while studying for his goals.`;
+                }
+              }
+
+              updateUI();
+            }
+
+            let tick = 0;
+            function drawScene() {
+              tick += 0.05;
+              const w = canvas.width;
+              const h = canvas.height;
+              ctx.clearRect(0, 0, w, h);
+
+              const grad = ctx.createLinearGradient(0, 0, 0, h);
+              if (state.atHome) {
+                grad.addColorStop(0, '#064e3b');
+                grad.addColorStop(1, '#09090b');
+              } else if (state.homesickness >= 55) {
+                grad.addColorStop(0, '#1e1b4b');
+                grad.addColorStop(1, '#09090b');
+              } else {
+                grad.addColorStop(0, '#1e293b');
+                grad.addColorStop(1, '#09090b');
+              }
+              ctx.fillStyle = grad;
+              ctx.fillRect(0, 0, w, h);
+
+              const groundY = 198;
+              ctx.strokeStyle = '#27272a';
+              ctx.lineWidth = 2;
+              ctx.beginPath();
+              ctx.moveTo(0, groundY);
+              ctx.lineTo(w, groundY);
+              ctx.stroke();
+
+              const cx = w / 2;
+
+              if (!state.atHome) {
+                const floatY = Math.sin(tick * 1.4) * 4;
+                const bx = cx + 125;
+                const by = 78 + floatY;
+
+                ctx.fillStyle = 'rgba(129, 140, 248, 0.35)';
+                ctx.beginPath();
+                ctx.arc(cx + 42, 118 + floatY * 0.4, 4, 0, Math.PI * 2);
+                ctx.arc(cx + 62, 102 + floatY * 0.7, 6, 0, Math.PI * 2);
+                ctx.fill();
+
+                ctx.fillStyle = 'rgba(24, 24, 27, 0.92)';
+                ctx.strokeStyle = 'rgba(129, 140, 248, 0.55)';
+                ctx.lineWidth = 1.5;
+                ctx.beginPath();
+                ctx.roundRect(bx - 58, by - 34, 116, 68, 14);
+                ctx.fill();
+                ctx.stroke();
+
+                ctx.fillStyle = '#f59e0b';
+                ctx.beginPath();
+                ctx.moveTo(bx, by - 22);
+                ctx.lineTo(bx - 20, by - 6);
+                ctx.lineTo(bx + 20, by - 6);
+                ctx.closePath();
+                ctx.fill();
+
+                ctx.fillStyle = '#e4e4e7';
+                ctx.fillRect(bx - 14, by - 6, 28, 20);
+                ctx.fillStyle = '#6366f1';
+                ctx.fillRect(bx - 4, by + 2, 8, 12);
+
+                ctx.fillStyle = '#a5b4fc';
+                ctx.font = '600 10px JetBrains Mono, monospace';
+                ctx.textAlign = 'center';
+                ctx.fillText('Thinking of Home', bx, by + 26);
+                ctx.textAlign = 'left';
+              }
+
+              if (state.atHome) {
+                ctx.fillStyle = 'rgba(251, 191, 36, 0.14)';
+                ctx.fillRect(cx - 165, 58, 76, 76);
+                ctx.strokeStyle = '#f59e0b';
+                ctx.lineWidth = 2;
+                ctx.strokeRect(cx - 165, 58, 76, 76);
+                ctx.beginPath();
+                ctx.moveTo(cx - 127, 58);
+                ctx.lineTo(cx - 127, 134);
+                ctx.moveTo(cx - 165, 96);
+                ctx.lineTo(cx - 89, 96);
+                ctx.stroke();
+              } else {
+                ctx.fillStyle = '#27272a';
+                ctx.fillRect(cx - 145, groundY - 46, 96, 6);
+                ctx.fillRect(cx - 135, groundY - 40, 6, 40);
+                ctx.fillRect(cx - 62, groundY - 40, 6, 40);
+
+                ctx.fillStyle = '#e4e4e7';
+                ctx.fillRect(cx - 115, groundY - 52, 34, 6);
+                ctx.fillStyle = '#6366f1';
+                ctx.fillRect(cx - 102, groundY - 56, 20, 4);
+              }
+
+              const mayankX = state.activity === 'studying' ? cx - 35 : cx;
+              const breathe = Math.sin(tick * 1.6) * 2;
+              const headX = mayankX;
+              const headY = groundY - 76 + breathe;
+
+              ctx.lineCap = 'round';
+              ctx.strokeStyle = '#fafafa';
+              ctx.lineWidth = 4;
+
+              ctx.beginPath();
+              ctx.moveTo(headX, headY + 18);
+              ctx.lineTo(headX, groundY - 28);
+              ctx.stroke();
+
+              ctx.beginPath();
+              ctx.moveTo(headX, groundY - 28);
+              ctx.lineTo(headX - 11, groundY);
+              ctx.moveTo(headX, groundY - 28);
+              ctx.lineTo(headX + 11, groundY);
+              ctx.stroke();
+
+              ctx.beginPath();
+              if (state.activity === 'crying') {
+                ctx.moveTo(headX, headY + 26);
+                ctx.lineTo(headX - 14, headY + 8);
+                ctx.moveTo(headX, headY + 26);
+                ctx.lineTo(headX + 14, headY + 8);
+              } else if (state.activity === 'studying') {
+                ctx.moveTo(headX, headY + 26);
+                ctx.lineTo(headX - 28, headY + 24 + Math.sin(tick * 4) * 3);
+                ctx.moveTo(headX, headY + 26);
+                ctx.lineTo(headX + 12, headY + 42);
+              } else {
+                ctx.moveTo(headX, headY + 26);
+                ctx.lineTo(headX - 15, headY + 44);
+                ctx.moveTo(headX, headY + 26);
+                ctx.lineTo(headX + 15, headY + 44);
+              }
+              ctx.stroke();
+
+              ctx.fillStyle = '#fde68a';
+              ctx.beginPath();
+              ctx.arc(headX, headY, 16, 0, Math.PI * 2);
+              ctx.fill();
+
+              ctx.fillStyle = '#18181b';
+              ctx.beginPath();
+              ctx.arc(headX, headY - 4, 16, Math.PI, Math.PI * 2);
+              ctx.fill();
+
+              ctx.fillStyle = '#09090b';
+              ctx.beginPath();
+              ctx.arc(headX - 5, headY - 1, 2, 0, Math.PI * 2);
+              ctx.arc(headX + 5, headY - 1, 2, 0, Math.PI * 2);
+              ctx.fill();
+
+              if (!state.atHome && state.homesickness >= 55) {
+                ctx.strokeStyle = '#09090b';
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                ctx.arc(headX, headY + 9, 5, Math.PI * 1.15, Math.PI * 1.85);
+                ctx.stroke();
+
+                ctx.fillStyle = '#38bdf8';
+                const tearOffset1 = (tick * 24) % 24;
+                const tearOffset2 = ((tick * 24) + 12) % 24;
+                ctx.beginPath();
+                ctx.arc(headX - 7, headY + 4 + tearOffset1, 2.5, 0, Math.PI * 2);
+                ctx.arc(headX + 7, headY + 4 + tearOffset2, 2.5, 0, Math.PI * 2);
+                ctx.fill();
+              } else {
+                ctx.strokeStyle = '#09090b';
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                ctx.arc(headX, headY + 4, 5, 0.15 * Math.PI, 0.85 * Math.PI);
+                ctx.stroke();
+              }
+
+              ctx.fillStyle = '#e4e4e7';
+              ctx.font = '600 11px JetBrains Mono, monospace';
+              ctx.textAlign = 'center';
+              ctx.fillText('Mayank', headX, headY - 24);
+              ctx.textAlign = 'left';
+
+              requestAnimationFrame(drawScene);
+            }
+
+            btns.forEach(btn => {
+              btn.addEventListener('click', () => handleAction(btn.dataset.act));
+            });
+
+            restartBtn.addEventListener('click', () => {
+              state = {
+                atHome: true,
+                daysAway: 0,
+                mood: 95,
+                homesickness: 5,
+                focus: 80,
+                studyPts: 0,
+                activity: 'home',
+                memoryIndex: 0,
+                recoveredShown: false
+              };
+              summaryBox.classList.remove('active');
+              logEl.textContent = 'Mayank is enjoying home-cooked food and laughter at home. Whenever you\'re ready, return to the hostel/study room.';
+              updateUI();
+            });
+
+            updateUI();
+            drawScene();
+          })();
+        </script>
+      </div>
+    </div>
+  </section>
+  <!-- Game 03: Tic-Tac-Toe Interactive Playground -->
+  <section id="playground" class="border-t border-zinc-800/80">
+    <div class="mx-auto max-w-5xl px-6 py-20">
+      <div class="text-center">
+        <span class="rounded-full border border-indigo-500/30 bg-indigo-500/10 px-3 py-1 font-mono text-xs text-indigo-300">
+          Game 03 · Interactive Artifact
+        </span>
+        <h2 class="mt-3 text-2xl font-bold tracking-tight text-white">Minimax Tic-Tac-Toe</h2>
+      </div>
+
+      <div id="ttt-game-wrapper">
+        <style>
+          #ttt-game-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            color: #fafafa;
+            padding: 28px 20px 0;
+            margin: 0 auto;
+            max-width: 360px;
+          }
+
+          #ttt-game-wrapper .ttt-controls {
+            margin-bottom: 16px;
+          }
+
+          #ttt-game-wrapper .ttt-select {
+            padding: 8px 14px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #e4e4e7;
+            background-color: #18181b;
+            border: 1px solid #27272a;
+            border-radius: 8px;
+            cursor: pointer;
+            outline: none;
+          }
+
+          #ttt-game-wrapper .ttt-select:focus {
+            border-color: #6366f1;
+          }
+
+          #ttt-game-wrapper .ttt-status {
+            margin-bottom: 18px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 1.05rem;
+            font-weight: 500;
+            color: #a1a1aa;
+            min-height: 1.5em;
+          }
+
+          #ttt-game-wrapper .ttt-board {
+            display: grid;
+            grid-template-columns: repeat(3, 90px);
+            grid-template-rows: repeat(3, 90px);
+            gap: 10px;
+            margin-bottom: 22px;
+          }
+
+          #ttt-game-wrapper .ttt-cell {
+            width: 90px;
+            height: 90px;
+            background-color: #18181b;
+            border: 1px solid #27272a;
+            border-radius: 12px;
+            font-size: 2.25rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: background-color 0.15s, border-color 0.15s, transform 0.1s;
+            user-select: none;
+          }
+
+          #ttt-game-wrapper .ttt-cell:hover:not(.ttt-taken) {
+            background-color: #27272a;
+            border-color: #3f3f46;
+          }
+
+          #ttt-game-wrapper .ttt-cell.ttt-x {
+            color: #818cf8;
+          }
+
+          #ttt-game-wrapper .ttt-cell.ttt-o {
+            color: #34d399;
+          }
+
+          #ttt-game-wrapper .ttt-cell.ttt-win {
+            background-color: rgba(16, 185, 129, 0.15);
+            border-color: #10b981;
+          }
+
+          #ttt-game-wrapper .ttt-reset-btn {
+            padding: 10px 24px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #09090b;
+            background-color: #fafafa;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.15s;
+          }
+
+          #ttt-game-wrapper .ttt-reset-btn:hover {
+            background-color: #e4e4e7;
+          }
+        </style>
+
+        <div class="ttt-controls">
+          <select id="ttt-mode" class="ttt-select" aria-label="Game Mode">
+            <option value="hard">vs AI (Unbeatable)</option>
+            <option value="easy">vs AI (Easy)</option>
+            <option value="pvp">2 Players</option>
+          </select>
+        </div>
+
+        <div class="ttt-status" id="ttt-status">Your turn (X)</div>
+
+        <div class="ttt-board" id="ttt-board">
+          <div class="ttt-cell" data-index="0"></div>
+          <div class="ttt-cell" data-index="1"></div>
+          <div class="ttt-cell" data-index="2"></div>
+          <div class="ttt-cell" data-index="3"></div>
+          <div class="ttt-cell" data-index="4"></div>
+          <div class="ttt-cell" data-index="5"></div>
+          <div class="ttt-cell" data-index="6"></div>
+          <div class="ttt-cell" data-index="7"></div>
+          <div class="ttt-cell" data-index="8"></div>
+        </div>
+
+        <button type="button" class="ttt-reset-btn" id="ttt-reset-btn">Restart Game</button>
+
+        <script>
+          (function () {
+            const wrapper = document.getElementById('ttt-game-wrapper');
+            const cells = wrapper.querySelectorAll('.ttt-cell');
+            const statusText = wrapper.querySelector('#ttt-status');
+            const resetBtn = wrapper.querySelector('#ttt-reset-btn');
+            const modeSelect = wrapper.querySelector('#ttt-mode');
+
+            let board = ['', '', '', '', '', '', '', '', ''];
+            let currentPlayer = 'X';
+            let gameActive = true;
+            let aiThinking = false;
+
+            const winConditions = [
+              [0, 1, 2], [3, 4, 5], [6, 7, 8],
+              [0, 3, 6], [1, 4, 7], [2, 5, 8],
+              [0, 4, 8], [2, 4, 6]
+            ];
+
+            function makeMove(index, player) {
+              board[index] = player;
+              cells[index].textContent = player;
+              cells[index].classList.add('ttt-taken', `ttt-${player.toLowerCase()}`);
+            }
+
+            function handleCellClick(e) {
+              const index = Number(e.target.getAttribute('data-index'));
+              if (board[index] !== '' || !gameActive || aiThinking) return;
+
+              makeMove(index, currentPlayer);
+              if (checkResult()) return;
+
+              if (modeSelect.value !== 'pvp' && currentPlayer === 'O') {
+                aiThinking = true;
+                statusText.textContent = 'AI is thinking...';
+                setTimeout(() => {
+                  const aiIndex = modeSelect.value === 'easy' ? getRandomMove() : getBestMove();
+                  if (aiIndex !== null && gameActive) {
+                    makeMove(aiIndex, 'O');
+                    checkResult();
+                  }
+                  aiThinking = false;
+                }, 300);
+              }
+            }
+
+            function checkResult() {
+              let winningCombo = null;
+
+              for (const condition of winConditions) {
+                const [a, b, c] = condition;
+                if (board[a] && board[a] === board[b] && board[a] === board[c]) {
+                  winningCombo = condition;
+                  break;
+                }
+              }
+
+              if (winningCombo) {
+                if (modeSelect.value === 'pvp') {
+                  statusText.textContent = `Player ${currentPlayer} wins!`;
+                } else {
+                  statusText.textContent = currentPlayer === 'X' ? 'You win!' : 'AI wins!';
+                }
+                gameActive = false;
+                winningCombo.forEach(i => cells[i].classList.add('ttt-win'));
+                return true;
+              }
+
+              if (!board.includes('')) {
+                statusText.textContent = "It's a draw!";
+                gameActive = false;
+                return true;
+              }
+
+              currentPlayer = currentPlayer === 'X' ? 'O' : 'X';
+              if (modeSelect.value === 'pvp') {
+                statusText.textContent = `Player ${currentPlayer}'s turn`;
+              } else {
+                statusText.textContent = currentPlayer === 'X' ? 'Your turn (X)' : 'AI turn (O)';
+              }
+              return false;
+            }
+
+            function getRandomMove() {
+              const available = board
+                .map((val, idx) => (val === '' ? idx : null))
+                .filter(val => val !== null);
+              if (available.length === 0) return null;
+              return available[Math.floor(Math.random() * available.length)];
+            }
+
+            function getBestMove() {
+              let bestScore = -Infinity;
+              let move = null;
+
+              for (let i = 0; i < 9; i++) {
+                if (board[i] === '') {
+                  board[i] = 'O';
+                  const score = minimax(board, 0, false);
+                  board[i] = '';
+                  if (score > bestScore) {
+                    bestScore = score;
+                    move = i;
+                  }
+                }
+              }
+              return move;
+            }
+
+            function minimax(newBoard, depth, isMaximizing) {
+              const result = evaluateBoard(newBoard);
+              if (result !== null) return result;
+
+              if (isMaximizing) {
+                let bestScore = -Infinity;
+                for (let i = 0; i < 9; i++) {
+                  if (newBoard[i] === '') {
+                    newBoard[i] = 'O';
+                    bestScore = Math.max(bestScore, minimax(newBoard, depth + 1, false));
+                    newBoard[i] = '';
+                  }
+                }
+                return bestScore;
+              } else {
+                let bestScore = Infinity;
+                for (let i = 0; i < 9; i++) {
+                  if (newBoard[i] === '') {
+                    newBoard[i] = 'X';
+                    bestScore = Math.min(bestScore, minimax(newBoard, depth + 1, true));
+                    newBoard[i] = '';
+                  }
+                }
+                return bestScore;
+              }
+            }
+
+            function evaluateBoard(b) {
+              for (const [a, bIdx, c] of winConditions) {
+                if (b[a] && b[a] === b[bIdx] && b[a] === b[c]) {
+                  return b[a] === 'O' ? 10 : -10;
+                }
+              }
+              return b.includes('') ? null : 0;
+            }
+
+            function restartGame() {
+              board = ['', '', '', '', '', '', '', '', ''];
+              currentPlayer = 'X';
+              gameActive = true;
+              aiThinking = false;
+              statusText.textContent = modeSelect.value === 'pvp' ? "Player X's turn" : 'Your turn (X)';
+
+              cells.forEach(cell => {
+                cell.textContent = '';
+                cell.classList.remove('ttt-taken', 'ttt-x', 'ttt-o', 'ttt-win');
+              });
+            }
+
+            cells.forEach(cell => cell.addEventListener('click', handleCellClick));
+            resetBtn.addEventListener('click', restartGame);
+            modeSelect.addEventListener('change', restartGame);
+          })();
+        </script>
+      </div>
+    </div>
+  </section>
+
+  <!-- Game 02: Chess Player vs AI Embed Snippet -->
+  <section id="chess-playground" class="border-t border-zinc-800/80">
+    <div class="mx-auto max-w-5xl px-6 py-20">
+      <div class="text-center">
+        <span class="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 font-mono text-xs text-emerald-300">
+          Game 04· Board Engine
+        </span>
+        <h2 class="mt-3 text-2xl font-bold tracking-tight text-white">Minimax Chess Engine</h2>
+      </div>
+
+      <div id="chess-game-wrapper">
+        <style>
+          #chess-game-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            color: #fafafa;
+            padding: 28px 12px 0;
+            margin: 0 auto;
+            max-width: 480px;
+            position: relative;
+          }
+
+          #chess-game-wrapper .ch-toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 14px;
+            width: 100%;
+          }
+
+          #chess-game-wrapper .ch-select,
+          #chess-game-wrapper .ch-btn {
+            padding: 8px 14px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: #e4e4e7;
+            background-color: #18181b;
+            border: 1px solid #27272a;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.15s, border-color 0.15s;
+          }
+
+          #chess-game-wrapper .ch-select:hover,
+          #chess-game-wrapper .ch-btn:hover:not(:disabled) {
+            background-color: #27272a;
+            border-color: #3f3f46;
+          }
+
+          #chess-game-wrapper .ch-btn:disabled {
+            opacity: 0.45;
+            cursor: not-allowed;
+          }
+
+          #chess-game-wrapper .ch-btn-primary {
+            background-color: #fafafa;
+            color: #09090b;
+            border-color: #fafafa;
+            font-weight: 600;
+          }
+
+          #chess-game-wrapper .ch-btn-primary:hover:not(:disabled) {
+            background-color: #e4e4e7;
+            border-color: #e4e4e7;
+          }
+
+          #chess-game-wrapper .ch-status {
+            margin-bottom: 12px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.95rem;
+            color: #a1a1aa;
+            min-height: 1.5em;
+            text-align: center;
+          }
+
+          #chess-game-wrapper .ch-status.ch-alert {
+            color: #f87171;
+            font-weight: 600;
+          }
+
+          #chess-game-wrapper .ch-captured {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            max-width: 416px;
+            min-height: 26px;
+            padding: 2px 6px;
+            margin-bottom: 6px;
+            font-size: 1.15rem;
+            line-height: 1;
+            color: #d4d4d8;
+          }
+
+          #chess-game-wrapper .ch-board {
+            display: grid;
+            grid-template-columns: repeat(8, 1fr);
+            grid-template-rows: repeat(8, 1fr);
+            width: 100%;
+            max-width: 416px;
+            aspect-ratio: 1 / 1;
+            border: 2px solid #27272a;
+            border-radius: 10px;
+            overflow: hidden;
+            user-select: none;
+            position: relative;
+          }
+
+          #chess-game-wrapper .ch-sq {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: clamp(1.6rem, 6.5vw, 2.35rem);
+            cursor: pointer;
+            transition: background-color 0.12s;
+          }
+
+          #chess-game-wrapper .ch-sq.light {
+            background-color: #3f3f46;
+          }
+
+          #chess-game-wrapper .ch-sq.dark {
+            background-color: #18181b;
+          }
+
+          #chess-game-wrapper .ch-sq.selected {
+            background-color: rgba(99, 102, 241, 0.55) !important;
+          }
+
+          #chess-game-wrapper .ch-sq.last-move {
+            box-shadow: inset 0 0 0 2px rgba(129, 140, 248, 0.55);
+          }
+
+          #chess-game-wrapper .ch-sq.in-check {
+            background-color: rgba(239, 68, 68, 0.55) !important;
+          }
+
+          #chess-game-wrapper .ch-sq.legal-move::after {
+            content: '';
+            width: 28%;
+            height: 28%;
+            border-radius: 50%;
+            background-color: rgba(129, 140, 248, 0.75);
+            pointer-events: none;
+          }
+
+          #chess-game-wrapper .ch-sq.legal-capture::after {
+            content: '';
+            position: absolute;
+            inset: 6%;
+            border-radius: 50%;
+            border: 3px solid rgba(52, 211, 153, 0.85);
+            pointer-events: none;
+          }
+
+          #chess-game-wrapper .ch-piece-w {
+            color: #ffffff;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
+            line-height: 1;
+          }
+
+          #chess-game-wrapper .ch-piece-b {
+            color: #09090b;
+            text-shadow: 0 0 2px rgba(255, 255, 255, 0.65), 0 1px 2px rgba(255, 255, 255, 0.35);
+            line-height: 1;
+          }
+
+          #chess-game-wrapper .ch-coord-rank {
+            position: absolute;
+            top: 2px;
+            left: 4px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.6rem;
+            color: rgba(228, 228, 231, 0.45);
+            pointer-events: none;
+          }
+
+          #chess-game-wrapper .ch-coord-file {
+            position: absolute;
+            bottom: 2px;
+            right: 4px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.6rem;
+            color: rgba(228, 228, 231, 0.45);
+            pointer-events: none;
+          }
+
+          #chess-game-wrapper .ch-promo-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(9, 9, 11, 0.85);
+            backdrop-filter: blur(4px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            z-index: 10;
+          }
+
+          #chess-game-wrapper .ch-promo-overlay.active {
+            display: flex;
+          }
+
+          #chess-game-wrapper .ch-promo-btn {
+            width: 56px;
+            height: 56px;
+            font-size: 2rem;
+            background: #27272a;
+            border: 1px solid #52525b;
+            border-radius: 10px;
+            color: #fafafa;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+          }
+
+          #chess-game-wrapper .ch-promo-btn:hover {
+            background: #4f46e5;
+            border-color: #818cf8;
+          }
+        </style>
+
+        <div class="ch-toolbar">
+          <select id="ch-mode" class="ch-select" aria-label="Chess Mode">
+            <option value="medium">vs AI (Medium)</option>
+            <option value="easy">vs AI (Easy)</option>
+            <option value="pvp">2 Players</option>
+          </select>
+          <button type="button" id="ch-undo-btn" class="ch-btn" disabled>Undo</button>
+          <button type="button" id="ch-reset-btn" class="ch-btn ch-btn-primary">New Game</button>
+        </div>
+
+        <div id="ch-status" class="ch-status">White's turn</div>
+
+        <div class="ch-captured">
+          <div id="ch-cap-w" title="Captured by White"></div>
+          <div id="ch-cap-b" title="Captured by Black"></div>
+        </div>
+
+        <div id="ch-board" class="ch-board">
+          <div id="ch-promo-overlay" class="ch-promo-overlay"></div>
+        </div>
+
+        <script>
+          (function () {
+            const wrapper = document.getElementById('chess-game-wrapper');
+            const boardEl = wrapper.querySelector('#ch-board');
+            const statusEl = wrapper.querySelector('#ch-status');
+            const modeSelect = wrapper.querySelector('#ch-mode');
+            const undoBtn = wrapper.querySelector('#ch-undo-btn');
+            const resetBtn = wrapper.querySelector('#ch-reset-btn');
+            const capWEl = wrapper.querySelector('#ch-cap-w');
+            const capBEl = wrapper.querySelector('#ch-cap-b');
+            const promoOverlay = wrapper.querySelector('#ch-promo-overlay');
+
+            const GLYPHS = {
+              w: { k: '♔', q: '♕', r: '♖', b: '♗', n: '♘', p: '♙' },
+              b: { k: '♚', q: '♛', r: '♜', b: '♝', n: '♞', p: '♟' }
+            };
+
+            const PIECE_VALUES = { p: 100, n: 320, b: 330, r: 500, q: 900, k: 20000 };
+
+            const PST = {
+              p: [
+                 0,  0,  0,  0,  0,  0,  0,  0,
+                50, 50, 50, 50, 50, 50, 50, 50,
+                10, 10, 20, 30, 30, 20, 10, 10,
+                 5,  5, 10, 25, 25, 10,  5,  5,
+                 0,  0,  0, 20, 20,  0,  0,  0,
+                 5, -5,-10,  0,  0,-10, -5,  5,
+                 5, 10, 10,-20,-20, 10, 10,  5,
+                 0,  0,  0,  0,  0,  0,  0,  0
+              ],
+              n: [
+                -50,-40,-30,-30,-30,-30,-40,-50,
+                -40,-20,  0,  0,  0,  0,-20,-40,
+                -30,  0, 10, 15, 15, 10,  0,-30,
+                -30,  5, 15, 20, 20, 15,  5,-30,
+                -30,  0, 15, 20, 20, 15,  0,-30,
+                -30,  5, 10, 15, 15, 10,  5,-30,
+                -40,-20,  0,  5,  5,  0,-20,-40,
+                -50,-40,-30,-30,-30,-30,-40,-50
+              ],
+              b: [
+                -20,-10,-10,-10,-10,-10,-10,-20,
+                -10,  0,  0,  0,  0,  0,  0,-10,
+                -10,  0,  5, 10, 10,  5,  0,-10,
+                -10,  5,  5, 10, 10,  5,  5,-10,
+                -10,  0, 10, 10, 10, 10,  0,-10,
+                -10, 10, 10, 10, 10, 10, 10,-10,
+                -10,  5,  0,  0,  0,  0,  5,-10,
+                -20,-10,-10,-10,-10,-10,-10,-20
+              ],
+              r: [
+                 0,  0,  0,  0,  0,  0,  0,  0,
+                 5, 10, 10, 10, 10, 10, 10,  5,
+                -5,  0,  0,  0,  0,  0,  0, -5,
+                -5,  0,  0,  0,  0,  0,  0, -5,
+                -5,  0,  0,  0,  0,  0,  0, -5,
+                -5,  0,  0,  0,  0,  0,  0, -5,
+                -5,  0,  0,  0,  0,  0,  0, -5,
+                 0,  0,  0,  5,  5,  0,  0,  0
+              ],
+              q: [
+                -20,-10,-10, -5, -5,-10,-10,-20,
+                -10,  0,  0,  0,  0,  0,  0,-10,
+                -10,  0,  5,  5,  5,  5,  0,-10,
+                 -5,  0,  5,  5,  5,  5,  0, -5,
+                  0,  0,  5,  5,  5,  5,  0, -5,
+                -10,  5,  5,  5,  5,  5,  0,-10,
+                -10,  0,  5,  0,  0,  0,  0,-10,
+                -20,-10,-10, -5, -5,-10,-10,-20
+              ],
+              k: [
+                -30,-40,-40,-50,-50,-40,-40,-30,
+                -30,-40,-40,-50,-50,-40,-40,-30,
+                -30,-40,-40,-50,-50,-40,-40,-30,
+                -30,-40,-40,-50,-50,-40,-40,-30,
+                -20,-30,-30,-40,-40,-30,-30,-20,
+                -10,-20,-20,-20,-20,-20,-20,-10,
+                 20, 20,  0,  0,  0,  0, 20, 20,
+                 20, 30, 10,  0,  0, 10, 30, 20
+              ]
+            };
+
+            let state = null;
+            let history = [];
+            let selectedSq = null;
+            let legalMovesForSelected = [];
+            let lastMove = null;
+            let aiThinking = false;
+            let gameOver = false;
+
+            function createInitialState() {
+              const backRank = ['r', 'n', 'b', 'q', 'k', 'b', 'n', 'r'];
+              const board = Array(64).fill(null);
+              for (let c = 0; c < 8; c++) {
+                board[c] = { color: 'b', type: backRank[c] };
+                board[8 + c] = { color: 'b', type: 'p' };
+                board[48 + c] = { color: 'w', type: 'p' };
+                board[56 + c] = { color: 'w', type: backRank[c] };
+              }
+              return {
+                board,
+                turn: 'w',
+                castling: { wK: true, wQ: true, bK: true, bQ: true },
+                ep: null,
+                captured: { w: [], b: [] }
+              };
+            }
+
+            function cloneState(s) {
+              return {
+                board: s.board.map(p => (p ? { ...p } : null)),
+                turn: s.turn,
+                castling: { ...s.castling },
+                ep: s.ep,
+                captured: { w: [...s.captured.w], b: [...s.captured.b] }
+              };
+            }
+
+            function rcToIdx(r, c) {
+              return r * 8 + c;
+            }
+
+            function idxToRc(idx) {
+              return [Math.floor(idx / 8), idx % 8];
+            }
+
+            function inBounds(r, c) {
+              return r >= 0 && r < 8 && c >= 0 && c < 8;
+            }
+
+            function isSquareAttacked(s, sq, byColor) {
+              const [r, c] = idxToRc(sq);
+
+              const pawnDir = byColor === 'w' ? 1 : -1;
+              for (const dc of [-1, 1]) {
+                const pr = r + pawnDir;
+                const pc = c + dc;
+                if (inBounds(pr, pc)) {
+                  const p = s.board[rcToIdx(pr, pc)];
+                  if (p && p.color === byColor && p.type === 'p') return true;
+                }
+              }
+
+              const knightOffsets = [[-2,-1],[-2,1],[-1,-2],[-1,2],[1,-2],[1,2],[2,-1],[2,1]];
+              for (const [dr, dc] of knightOffsets) {
+                const nr = r + dr, nc = c + dc;
+                if (inBounds(nr, nc)) {
+                  const p = s.board[rcToIdx(nr, nc)];
+                  if (p && p.color === byColor && p.type === 'n') return true;
+                }
+              }
+
+              for (let dr = -1; dr <= 1; dr++) {
+                for (let dc = -1; dc <= 1; dc++) {
+                  if (dr === 0 && dc === 0) continue;
+                  const kr = r + dr, kc = c + dc;
+                  if (inBounds(kr, kc)) {
+                    const p = s.board[rcToIdx(kr, kc)];
+                    if (p && p.color === byColor && p.type === 'k') return true;
+                  }
+                }
+              }
+
+              const ortho = [[-1,0],[1,0],[0,-1],[0,1]];
+              for (const [dr, dc] of ortho) {
+                let nr = r + dr, nc = c + dc;
+                while (inBounds(nr, nc)) {
+                  const p = s.board[rcToIdx(nr, nc)];
+                  if (p) {
+                    if (p.color === byColor && (p.type === 'r' || p.type === 'q')) return true;
+                    break;
+                  }
+                  nr += dr;
+                  nc += dc;
+                }
+              }
+
+              const diag = [[-1,-1],[-1,1],[1,-1],[1,1]];
+              for (const [dr, dc] of diag) {
+                let nr = r + dr, nc = c + dc;
+                while (inBounds(nr, nc)) {
+                  const p = s.board[rcToIdx(nr, nc)];
+                  if (p) {
+                    if (p.color === byColor && (p.type === 'b' || p.type === 'q')) return true;
+                    break;
+                  }
+                  nr += dr;
+                  nc += dc;
+                }
+              }
+
+              return false;
+            }
+
+            function findKing(s, color) {
+              for (let i = 0; i < 64; i++) {
+                const p = s.board[i];
+                if (p && p.color === color && p.type === 'k') return i;
+              }
+              return -1;
+            }
+
+            function isInCheck(s, color) {
+              const kingSq = findKing(s, color);
+              const opp = color === 'w' ? 'b' : 'w';
+              return isSquareAttacked(s, kingSq, opp);
+            }
+
+            function generatePseudoMoves(s, color) {
+              const moves = [];
+              const opp = color === 'w' ? 'b' : 'w';
+
+              for (let i = 0; i < 64; i++) {
+                const p = s.board[i];
+                if (!p || p.color !== color) continue;
+                const [r, c] = idxToRc(i);
+
+                if (p.type === 'p') {
+                  const dir = color === 'w' ? -1 : 1;
+                  const startRank = color === 'w' ? 6 : 1;
+                  const promoRank = color === 'w' ? 0 : 7;
+
+                  const r1 = r + dir;
+                  if (inBounds(r1, c) && !s.board[rcToIdx(r1, c)]) {
+                    if (r1 === promoRank) {
+                      ['q', 'r', 'b', 'n'].forEach(promo => moves.push({ from: i, to: rcToIdx(r1, c), promo }));
+                    } else {
+                      moves.push({ from: i, to: rcToIdx(r1, c) });
+                      const r2 = r + dir * 2;
+                      if (r === startRank && !s.board[rcToIdx(r2, c)]) {
+                        moves.push({ from: i, to: rcToIdx(r2, c), doublePawn: true });
+                      }
+                    }
+                  }
+
+                  for (const dc of [-1, 1]) {
+                    const nc = c + dc;
+                    if (!inBounds(r1, nc)) continue;
+                    const targetSq = rcToIdx(r1, nc);
+                    const target = s.board[targetSq];
+                    if (target && target.color === opp) {
+                      if (r1 === promoRank) {
+                        ['q', 'r', 'b', 'n'].forEach(promo => moves.push({ from: i, to: targetSq, capture: true, promo }));
+                      } else {
+                        moves.push({ from: i, to: targetSq, capture: true });
+                      }
+                    } else if (s.ep === targetSq) {
+                      moves.push({ from: i, to: targetSq, capture: true, epCapture: true });
+                    }
+                  }
+                } else if (p.type === 'n') {
+                  const offsets = [[-2,-1],[-2,1],[-1,-2],[-1,2],[1,-2],[1,2],[2,-1],[2,1]];
+                  for (const [dr, dc] of offsets) {
+                    const nr = r + dr, nc = c + dc;
+                    if (!inBounds(nr, nc)) continue;
+                    const targetSq = rcToIdx(nr, nc);
+                    const target = s.board[targetSq];
+                    if (!target || target.color === opp) {
+                      moves.push({ from: i, to: targetSq, capture: Boolean(target) });
+                    }
+                  }
+                } else if (p.type === 'k') {
+                  for (let dr = -1; dr <= 1; dr++) {
+                    for (let dc = -1; dc <= 1; dc++) {
+                      if (dr === 0 && dc === 0) continue;
+                      const nr = r + dr, nc = c + dc;
+                      if (!inBounds(nr, nc)) continue;
+                      const targetSq = rcToIdx(nr, nc);
+                      const target = s.board[targetSq];
+                      if (!target || target.color === opp) {
+                        moves.push({ from: i, to: targetSq, capture: Boolean(target) });
+                      }
+                    }
+                  }
+
+                  if (!isInCheck(s, color)) {
+                    if (color === 'w' && i === 60) {
+                      if (s.castling.wK && !s.board[61] && !s.board[62] &&
+                          !isSquareAttacked(s, 61, 'b') && !isSquareAttacked(s, 62, 'b')) {
+                        moves.push({ from: 60, to: 62, castle: 'wK' });
+                      }
+                      if (s.castling.wQ && !s.board[59] && !s.board[58] && !s.board[57] &&
+                          !isSquareAttacked(s, 59, 'b') && !isSquareAttacked(s, 58, 'b')) {
+                        moves.push({ from: 60, to: 58, castle: 'wQ' });
+                      }
+                    } else if (color === 'b' && i === 4) {
+                      if (s.castling.bK && !s.board[5] && !s.board[6] &&
+                          !isSquareAttacked(s, 5, 'w') && !isSquareAttacked(s, 6, 'w')) {
+                        moves.push({ from: 4, to: 6, castle: 'bK' });
+                      }
+                      if (s.castling.bQ && !s.board[3] && !s.board[2] && !s.board[1] &&
+                          !isSquareAttacked(s, 3, 'w') && !isSquareAttacked(s, 2, 'w')) {
+                        moves.push({ from: 4, to: 2, castle: 'bQ' });
+                      }
+                    }
+                  }
+                } else {
+                  const dirs = p.type === 'r'
+                    ? [[-1,0],[1,0],[0,-1],[0,1]]
+                    : p.type === 'b'
+                      ? [[-1,-1],[-1,1],[1,-1],[1,1]]
+                      : [[-1,0],[1,0],[0,-1],[0,1],[-1,-1],[-1,1],[1,-1],[1,1]];
+
+                  for (const [dr, dc] of dirs) {
+                    let nr = r + dr, nc = c + dc;
+                    while (inBounds(nr, nc)) {
+                      const targetSq = rcToIdx(nr, nc);
+                      const target = s.board[targetSq];
+                      if (!target) {
+                        moves.push({ from: i, to: targetSq });
+                      } else {
+                        if (target.color === opp) {
+                          moves.push({ from: i, to: targetSq, capture: true });
+                        }
+                        break;
+                      }
+                      nr += dr;
+                      nc += dc;
+                    }
+                  }
+                }
+              }
+
+              return moves;
+            }
+
+            function applyMove(s, move) {
+              const next = cloneState(s);
+              const piece = next.board[move.from];
+              const opp = piece.color === 'w' ? 'b' : 'w';
+
+              if (move.epCapture) {
+                const capSq = move.to + (piece.color === 'w' ? 8 : -8);
+                const capPiece = next.board[capSq];
+                if (capPiece) next.captured[piece.color].push(capPiece.type);
+                next.board[capSq] = null;
+              } else if (next.board[move.to]) {
+                next.captured[piece.color].push(next.board[move.to].type);
+              }
+
+              next.board[move.to] = move.promo ? { color: piece.color, type: move.promo } : piece;
+              next.board[move.from] = null;
+
+              if (move.castle === 'wK') { next.board[61] = next.board[63]; next.board[63] = null; }
+              if (move.castle === 'wQ') { next.board[59] = next.board[56]; next.board[56] = null; }
+              if (move.castle === 'bK') { next.board[5] = next.board[7]; next.board[7] = null; }
+              if (move.castle === 'bQ') { next.board[3] = next.board[0]; next.board[0] = null; }
+
+              if (move.from === 60 || move.to === 60) { next.castling.wK = false; next.castling.wQ = false; }
+              if (move.from === 4 || move.to === 4) { next.castling.bK = false; next.castling.bQ = false; }
+              if (move.from === 63 || move.to === 63) next.castling.wK = false;
+              if (move.from === 56 || move.to === 56) next.castling.wQ = false;
+              if (move.from === 7 || move.to === 7) next.castling.bK = false;
+              if (move.from === 0 || move.to === 0) next.castling.bQ = false;
+
+              next.ep = move.doublePawn ? (move.from + move.to) / 2 : null;
+              next.turn = opp;
+              return next;
+            }
+
+            function getLegalMoves(s, color) {
+              return generatePseudoMoves(s, color).filter(m => {
+                const after = applyMove(s, m);
+                return !isInCheck(after, color);
+              });
+            }
+
+            function evaluateBoard(s) {
+              let score = 0;
+              for (let i = 0; i < 64; i++) {
+                const p = s.board[i];
+                if (!p) continue;
+                const pstIdx = p.color === 'w' ? i : (7 - Math.floor(i / 8)) * 8 + (i % 8);
+                const val = PIECE_VALUES[p.type] + (PST[p.type][pstIdx] || 0);
+                score += p.color === 'b' ? val : -val;
+              }
+              return score;
+            }
+
+            function minimax(s, depth, alpha, beta, maximizing) {
+              const color = maximizing ? 'b' : 'w';
+              const legal = getLegalMoves(s, color);
+
+              if (legal.length === 0) {
+                if (isInCheck(s, color)) {
+                  return maximizing ? -99999 - depth : 99999 + depth;
+                }
+                return 0;
+              }
+
+              if (depth === 0) return evaluateBoard(s);
+
+              legal.sort((a, b) => (b.capture ? 1 : 0) - (a.capture ? 1 : 0));
+
+              if (maximizing) {
+                let maxEval = -Infinity;
+                for (const m of legal) {
+                  const ev = minimax(applyMove(s, m), depth - 1, alpha, beta, false);
+                  maxEval = Math.max(maxEval, ev);
+                  alpha = Math.max(alpha, ev);
+                  if (beta <= alpha) break;
+                }
+                return maxEval;
+              } else {
+                let minEval = Infinity;
+                for (const m of legal) {
+                  const ev = minimax(applyMove(s, m), depth - 1, alpha, beta, true);
+                  minEval = Math.min(minEval, ev);
+                  beta = Math.min(beta, ev);
+                  if (beta <= alpha) break;
+                }
+                return minEval;
+              }
+            }
+
+            function chooseAIMove() {
+              const legal = getLegalMoves(state, 'b');
+              if (legal.length === 0) return null;
+
+              if (modeSelect.value === 'easy') {
+                return legal[Math.floor(Math.random() * legal.length)];
+              }
+
+              let bestScore = -Infinity;
+              let bestMoves = [];
+              for (const m of legal) {
+                const score = minimax(applyMove(state, m), 2, -Infinity, Infinity, false);
+                if (score > bestScore) {
+                  bestScore = score;
+                  bestMoves = [m];
+                } else if (score === bestScore) {
+                  bestMoves.push(m);
+                }
+              }
+              return bestMoves[Math.floor(Math.random() * bestMoves.length)];
+            }
+
+            function render() {
+              Array.from(boardEl.children).forEach(child => {
+                if (child !== promoOverlay) child.remove();
+              });
+
+              const files = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'];
+              const checkedKingSq = isInCheck(state, state.turn) ? findKing(state, state.turn) : -1;
+
+              for (let i = 0; i < 64; i++) {
+                const [r, c] = idxToRc(i);
+                const sq = document.createElement('div');
+                sq.className = `ch-sq ${(r + c) % 2 === 0 ? 'light' : 'dark'}`;
+                sq.dataset.sq = i;
+
+                if (selectedSq === i) sq.classList.add('selected');
+                if (lastMove && (lastMove.from === i || lastMove.to === i)) sq.classList.add('last-move');
+                if (checkedKingSq === i) sq.classList.add('in-check');
+
+                const moveMatch = legalMovesForSelected.find(m => m.to === i);
+                if (moveMatch) {
+                  sq.classList.add(moveMatch.capture ? 'legal-capture' : 'legal-move');
+                }
+
+                if (c === 0) {
+                  const rankLabel = document.createElement('span');
+                  rankLabel.className = 'ch-coord-rank';
+                  rankLabel.textContent = 8 - r;
+                  sq.appendChild(rankLabel);
+                }
+                if (r === 7) {
+                  const fileLabel = document.createElement('span');
+                  fileLabel.className = 'ch-coord-file';
+                  fileLabel.textContent = files[c];
+                  sq.appendChild(fileLabel);
+                }
+
+                const p = state.board[i];
+                if (p) {
+                  const pieceEl = document.createElement('span');
+                  pieceEl.className = p.color === 'w' ? 'ch-piece-w' : 'ch-piece-b';
+                  pieceEl.textContent = GLYPHS[p.color][p.type];
+                  sq.appendChild(pieceEl);
+                }
+
+                sq.addEventListener('click', () => handleSquareClick(i));
+                boardEl.appendChild(sq);
+              }
+
+              capWEl.textContent = state.captured.w.map(t => GLYPHS.b[t]).join('');
+              capBEl.textContent = state.captured.b.map(t => GLYPHS.w[t]).join('');
+              undoBtn.disabled = history.length === 0 || aiThinking;
+              updateStatus();
+            }
+
+            function updateStatus() {
+              const legal = getLegalMoves(state, state.turn);
+              const inCheck = isInCheck(state, state.turn);
+              const turnName = state.turn === 'w' ? 'White' : 'Black';
+
+              statusEl.classList.remove('ch-alert');
+              if (legal.length === 0) {
+                gameOver = true;
+                if (inCheck) {
+                  const winner = state.turn === 'w' ? 'Black' : 'White';
+                  statusEl.textContent = `Checkmate — ${winner} wins!`;
+                  statusEl.classList.add('ch-alert');
+                } else {
+                  statusEl.textContent = 'Stalemate — Draw!';
+                }
+                return;
+              }
+
+              if (aiThinking) {
+                statusEl.textContent = 'AI is thinking...';
+                return;
+              }
+
+              if (inCheck) {
+                statusEl.textContent = `${turnName} is in check!`;
+                statusEl.classList.add('ch-alert');
+              } else {
+                statusEl.textContent = `${turnName}'s turn`;
+              }
+            }
+
+            function promptPromotion(color, promoMoves) {
+              promoOverlay.innerHTML = '';
+              promoOverlay.classList.add('active');
+              ['q', 'r', 'b', 'n'].forEach(type => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'ch-promo-btn';
+                btn.textContent = GLYPHS[color][type];
+                btn.addEventListener('click', () => {
+                  promoOverlay.classList.remove('active');
+                  const chosen = promoMoves.find(m => m.promo === type);
+                  if (chosen) commitMove(chosen);
+                });
+                promoOverlay.appendChild(btn);
+              });
+            }
+
+            function commitMove(move) {
+              history.push({ state: cloneState(state), lastMove });
+              state = applyMove(state, move);
+              lastMove = move;
+              selectedSq = null;
+              legalMovesForSelected = [];
+              render();
+
+              if (!gameOver && modeSelect.value !== 'pvp' && state.turn === 'b') {
+                aiThinking = true;
+                updateStatus();
+                setTimeout(() => {
+                  const aiMove = chooseAIMove();
+                  aiThinking = false;
+                  if (aiMove) {
+                    state = applyMove(state, aiMove);
+                    lastMove = aiMove;
+                  }
+                  render();
+                }, 260);
+              }
+            }
+
+            function handleSquareClick(sq) {
+              if (gameOver || aiThinking) return;
+              if (modeSelect.value !== 'pvp' && state.turn === 'b') return;
+
+              const matchingMoves = legalMovesForSelected.filter(m => m.to === sq);
+              if (matchingMoves.length > 0) {
+                if (matchingMoves[0].promo) {
+                  promptPromotion(state.turn, matchingMoves);
+                } else {
+                  commitMove(matchingMoves[0]);
+                }
+                return;
+              }
+
+              const piece = state.board[sq];
+              if (piece && piece.color === state.turn) {
+                selectedSq = sq;
+                legalMovesForSelected = getLegalMoves(state, state.turn).filter(m => m.from === sq);
+              } else {
+                selectedSq = null;
+                legalMovesForSelected = [];
+              }
+              render();
+            }
+
+            function resetGame() {
+              state = createInitialState();
+              history = [];
+              selectedSq = null;
+              legalMovesForSelected = [];
+              lastMove = null;
+              aiThinking = false;
+              gameOver = false;
+              promoOverlay.classList.remove('active');
+              render();
+            }
+
+            function undoMove() {
+              if (history.length === 0 || aiThinking) return;
+              const prev = history.pop();
+              state = prev.state;
+              lastMove = prev.lastMove;
+              selectedSq = null;
+              legalMovesForSelected = [];
+              gameOver = false;
+              promoOverlay.classList.remove('active');
+              render();
+            }
+
+            resetBtn.addEventListener('click', resetGame);
+            undoBtn.addEventListener('click', undoMove);
+            modeSelect.addEventListener('change', resetGame);
+
+            resetGame();
+          })();
+        </script>
+      </div>
+    </div>
+  </section>
+
+ 
+
+  
+
+  <!-- Footer -->
+  <footer id="contact" class="border-t border-zinc-800/80">
+    <div class="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 px-6 py-10 text-sm text-zinc-500 sm:flex-row">
+      <p>© 2026 Mayank · Built under .08 Labs</p>
+      <div class="flex gap-6">
+        <a href="mailto:mayank168256@gmail.com" class="hover:text-zinc-300">mayank168256@gmail.com</a>
+        <a href="https://youtube.com/@the_mayank_mode?si=Ks1ubdEnQEqVexwn" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-300">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
